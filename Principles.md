@@ -1,8 +1,9 @@
 - **Ship early and often.**
-  - We are building products and infrastructure for a fast-moving industry.
+  - We are building products and infrastructure in a fast-moving industry.
   - We must constantly ship product to benefit from user feedback.
 - **Generate and share revenue.**
-  - AI will generate a tremendous amount of value for people. 
+  - AI will generate a tremendous amount of monetary value for people.
+  - That value should be as broadly shared as possible.
 - **Bitcoin not crypto.**
   - Shitcoin token ponzinomics do not belong in the AI space.
   - Convoluted crypto governance mechanisms like "DAOs" (which are neither decentralized nor autonomous) introduce unnecessary complexity and have a long track record of using confusing abstractions to obscure bad behavior. 
