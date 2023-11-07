@@ -3,6 +3,8 @@
   - We need their feedback to ensure we're building the right thing.
 - **Generate and share revenue.**
   - We charge money for products.
+  - We split revenue fairly between our company, crowdsourced GPU providers, developers, referrers, model providers, and anyone else whose value can be quantified.
+  - We publish transparent metrics about revenue flows and splits.
 - **Bitcoin not crypto.**
   - Shitcoin token ponzinomics do not belong in the AI space.
   - Convoluted crypto governance mechanisms introduce unnecessary complexity and have a long track record of obscuring bad behavior. 
