@@ -1,0 +1,10 @@
+- **Ship early and often.**
+  - We are building products and infrastructure for a fast-moving industry.
+  - We must constantly ship product to benefit from user feedback.
+- **Generate and share revenue.**
+  - AI will generate a tremendous amount of value for people. 
+- **Bitcoin not crypto.**
+  - Shitcoin token ponzinomics do not belong in the AI space.
+  - Convoluted crypto governance mechanisms like "DAOs" (which are neither decentralized nor autonomous) introduce unnecessary complexity and have a long track record of using confusing abstractions to obscure bad behavior. 
+  - Where global, uncensorable, fast micropayments are needed, we'll use bitcoin and its layers like Lightning.
+  - Where decentralized data is needed to supplement bitcoin payments, we'll use an adjacent protocol like Nostr.
