@@ -19,8 +19,7 @@ We'll focus first on training agents to interact with web APIs.
 - File
 
 ### Plan
-
+- Task
 
 ### Act
-- Task
 - Step
