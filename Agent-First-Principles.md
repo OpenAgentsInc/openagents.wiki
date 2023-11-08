@@ -38,6 +38,9 @@ We'll focus first on training agents to interact with web APIs.
 - User has many Files.
 - Conversation has many Messages.
 - Conversation may have many Files.
+- Agent has many Tasks.
 - Task has many Steps.
+- Task has one Output.
+- Task may have many Artifacts.
 - Step has one Output.
 - Step may have many Artifacts.
