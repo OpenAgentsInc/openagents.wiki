@@ -3,11 +3,12 @@ An agent must:
 - **PLAN:** Create a plan to follow the directions
 - **ACT:** Take actions to execute the plan
 
-Actions will be interactions via:
+Actions could be interactions via:
 - Web (APIs or browser)
 - Desktop (Apps or filesystem)
 - Telecom systems
-- And more...
+- Robotics
+- And more
 
 We'll focus first on training agents to interact with web APIs.
 
