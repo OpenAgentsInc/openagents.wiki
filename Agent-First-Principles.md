@@ -10,3 +10,17 @@ Actions will be interactions via:
 - And more...
 
 We'll focus first on training agents to interact with web APIs.
+
+## Data models
+
+### Chat
+- Conversation
+- Message
+- File
+
+### Plan
+
+
+### Act
+- Task
+- Step
