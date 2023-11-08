@@ -9,3 +9,4 @@ Actions will be interactions via:
 - Telecom systems
 - And more...
 
+We'll focus first on training agents to interact with web APIs.
