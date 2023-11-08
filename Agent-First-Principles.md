@@ -13,6 +13,10 @@ We'll focus first on training agents to interact with web APIs.
 
 ## Data models
 
+### Actors
+- User
+- Agent
+
 ### Chat
 - Conversation
 - Message
@@ -25,3 +29,14 @@ We'll focus first on training agents to interact with web APIs.
 ### Act
 - Output
 - Artifact
+
+## Relationships
+
+- User has many Agents.
+- User and Agent have many Conversations.
+- User has many Files.
+- Conversation has many Messages.
+- Conversation may have many Files.
+- Task has many Steps.
+- Step has one Output.
+- Step may have many Artifacts.
