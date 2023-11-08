@@ -31,7 +31,7 @@ We'll focus first on training agents to interact with web APIs.
 - Output
 - Artifact
 
-## Relationships
+## Data model relationships
 
 - User has many Agents.
 - User and Agent have many Conversations.
