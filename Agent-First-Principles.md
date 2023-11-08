@@ -23,5 +23,5 @@ We'll focus first on training agents to interact with web APIs.
 - Step
 
 ### Act
-- Result
+- Output
 - Artifact
