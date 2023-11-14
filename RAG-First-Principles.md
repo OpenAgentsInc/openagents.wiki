@@ -1,5 +1,8 @@
-**Why?**
+**Why**
 - We need an agent to act on knowledge it wasn't trained on.
 
-**What?**
+**What**
 - Retrieval-Augmented Generation is a technique where an AI first finds relevant information from a large database, then uses this information to generate an informed response.
+
+**How**
+- Data must be stored in a database such that the agent can find information relevant to a query
