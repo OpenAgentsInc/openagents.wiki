@@ -12,3 +12,7 @@
   - The user query should be converted to a vector embedding
 - Perform the search
   - A cosine similarity search should be run between the query embedding and the user's file embeddings
+- Return the most relevant documents
+  - content and metadata for each
+- Combine resulting text/metadata into a prompt
+- Send prompt to LLM to synthesize an answer
