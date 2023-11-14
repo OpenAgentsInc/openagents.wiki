@@ -18,3 +18,10 @@
   - How should we limit? Should we try to fill up the context window with as much content as possible?
 - Combine resulting text/metadata into a prompt
 - Send prompt to LLM to synthesize an answer
+
+**Buildout Order**
+- Write unit tests for new data models Chunk+Embedding and relationship with File
+- Write feature tests for:
+  - creating and retrieving embeddings from database
+
+
