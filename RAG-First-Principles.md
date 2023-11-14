@@ -15,5 +15,6 @@
   - A cosine similarity search should be run between the query embedding and the user's file embeddings
 - Return the most relevant documents
   - content and metadata for each
+  - How should we limit? Should we try to fill up the context window with as much content as possible?
 - Combine resulting text/metadata into a prompt
 - Send prompt to LLM to synthesize an answer
