@@ -23,6 +23,7 @@
 - Write unit tests for new data models Chunk+Embedding and relationship with File
 - Write feature tests for:
   - creating and retrieving embeddings from database
+  - converting user query into embedding
   - running cosine similarity search
   - generating text inference
   - full RAG query flow
