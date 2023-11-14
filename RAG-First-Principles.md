@@ -10,4 +10,5 @@
   - Should `File` have `Chunk` that has `Embedding`?
 - A user query should be converted into a search over documents for appropriate context
   - The user query should be converted to a vector embedding
+- Perform the search
   - A cosine similarity search should be run between the query embedding and the user's file embeddings
