@@ -7,3 +7,4 @@
 **How**
 - Data must be stored in a database such that the agent can find information relevant to a query
   - Each `File` will have one (or more?) `Embedding`
+  - Should `File` have `Chunk` that has `Embedding`?
