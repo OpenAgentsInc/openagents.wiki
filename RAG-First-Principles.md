@@ -7,7 +7,8 @@
 **How**
 - Data must be stored in a database such that the agent can find information relevant to a query
   - `File` has many `Chunks` 
-  - `Chunk` has one `Embedding`
+  - `Chunk` has one `Embedding` 
+  - Both file and query will use the same embedding model, ____
 - A user query should be converted into a search over documents for appropriate context
   - The user query should be converted from natural language to a vector embedding
 - Perform the search
