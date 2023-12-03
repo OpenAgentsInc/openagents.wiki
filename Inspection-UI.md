@@ -1,11 +1,13 @@
 We want full transparency into what agents do - and why.
 
-## Types of tasks
+This should be in an easily accessible web UI allowing for public inspection and ease of developer iteration.
+
+## Types of agent tasks
 - Make an LLM call
 - Query a vector database
 - Make an API call (GitHub)
 
-Every time one of those things happens, we want an easy way to see...
+Every time an agent attempts a task, we want an easy way to see...
 
 - Description - what's going on
 - Input
