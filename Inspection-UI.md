@@ -3,6 +3,10 @@ We want full transparency into what agents do - and why.
 This should be in an easily accessible web UI allowing for public inspection and ease of developer iteration.
 
 ## Types of agent tasks
+- Auditing a GitHub repo
+- Making code commits / PRs
+
+## Types of agent steps
 - Make an LLM call
 - Query a vector database
 - Make an API call (GitHub)
