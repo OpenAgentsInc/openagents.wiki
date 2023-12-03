@@ -11,7 +11,7 @@ This should be in an easily accessible web UI allowing for public inspection and
 - Query a vector database
 - Make an API call (GitHub)
 
-Every time an agent attempts a task, we want an easy way to see...
+Every time an agent attempts a task step, we want an easy way to see...
 
 - Description 
 - Input
