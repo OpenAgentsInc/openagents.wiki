@@ -22,3 +22,6 @@ Every time an agent attempts a task step, we want an easy way to see...
 - How long did it take
 - What APIs were used
 - What agent/userid
+
+![inspectionui](https://github.com/ArcadeLabsInc/openagents/assets/14167547/1de5356e-e4cb-43f3-aa60-e2aa97690e52)
+
