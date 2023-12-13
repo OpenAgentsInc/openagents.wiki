@@ -21,3 +21,9 @@ To retrieve relevant material to feed into an LLM call's context, we will vector
 Reflections may include statements describing a code author's _**inferred intent**_. 
 
 It may for example become clear strictly from GitHub commit messages (for example "try to fix this fucking thing" and "try it another way"), paired with the diffs for those commits, what a user is struggling with and what would be a much appreciated fix.
+
+Zooming out: the cadence of features a user adds to codebase, paired with knowledge derived from perhaps a README about the overall intent of the project, may enable an agent to suggest highly specific & desired advancements in a codebase.
+
+First we need to generate those higher level observations.
+
+Let's revisit the Generative Agents paper:
