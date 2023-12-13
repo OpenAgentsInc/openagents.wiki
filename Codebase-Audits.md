@@ -26,7 +26,7 @@ Zooming out: the cadence of features a user adds to codebase, paired with knowle
 
 First we need to generate those higher level observations.
 
-Let's revisit the Generative Agents paper:
+Let's revisit the Generative Agents paper (edited slightly to reflect our autodev use case instead of the original RPG example):
 
 > ### 1. Memory and Retrieval
 > 
