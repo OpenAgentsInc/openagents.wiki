@@ -16,4 +16,8 @@ For example, an agent may observe:
 
 Any and all such knowledge may be relevant to a given action taken by an agent, but most of which would not fit in the context window of a given LLM call.
 
-To retrieve relevant material to feed into context, we will vector-embed all of the above, as well as the reflections upon those things.
+To retrieve relevant material to feed into an LLM call's context, we will vector-embed all of the above, as well as the reflections upon those observations.
+
+Reflections may include statements describing a code author's _**inferred intent**_. 
+
+It may for example become clear strictly from GitHub commit messages (for example "try to fix this fucking thing" and "try it another way"), paired with the diffs for those commits, what a user is struggling with and what would be a much appreciated fix.
