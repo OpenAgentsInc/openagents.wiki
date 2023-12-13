@@ -61,3 +61,8 @@ The important part for us, building on memory and retrieval, is reflection:
 > What 5 high-level insights can you infer from the above statements? (example format: insight (because of 1, 5, 3))
 > 
 > This process generates statements such as Klaus Mueller is dedicated to his research on gentrification (because of 1, 2, 8, 15). We parse and store the statement as a reflection in the memory stream, including pointers to the memory objects that were cited. Reflection explicitly allows the agents to reflect not only on their observations but also on other reflections: for example, the second statement about Klaus Mueller above is a reflection that Klaus previously had, not an observation from his environment. As a result, agents generate trees of reflections: the leaf nodes of the tree represent the base observations, and the non-leaf nodes represent thoughts that become more abstract and higher-level the higher up the tree they are.
+
+## Audit flow
+Given a repo we'll first pull from the GitHub API the file/folder hierarchy of the root folder.
+
+Basic observed data will be logged as observations. Then we'll make reflections based on those observations. We can make further reflections based on reading a given GitHub issue and assessing relevance of any observed data to the GitHub issue. Then we can empower the agent to decide which folder or file to look more deeply at to gather more information needed to solve the issue or complete a general audit.
