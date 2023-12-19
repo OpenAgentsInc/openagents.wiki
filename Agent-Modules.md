@@ -3,3 +3,4 @@
 - Actions
 - Critic
 - Skills
+- Memory
