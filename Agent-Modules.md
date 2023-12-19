@@ -1,6 +1,7 @@
-- Environment
-- Curriculum
 - Actions
 - Critic
-- Skills
+- Curriculum
+- Environment
 - Memory
+- Skills
+- Tools
