@@ -1,7 +1,8 @@
-- Actions
-- Critic
-- Curriculum
-- Environment
-- Memory
-- Skills
-- Tools
+- Actions - Writing code or comments, submitting pull requests
+- Critic - Self-validation via tests or review
+- Curriculum - Task planning
+- Environment - Interactions with environment (GitHub)
+- Memory - Storage of observed events
+- Reflection - Reflecting on observations
+- Skills - Complex learned behaviors
+- Tools - Integrations
