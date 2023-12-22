@@ -3,6 +3,7 @@
 - Curriculum - Task planning
 - Environment - Interactions with environment (GitHub)
 - Memory - Storage of observed events
+- Payments - Sending & receiving payments
 - Reflection - Reflecting on observations
 - Skills - Complex learned behaviors
 - Tools - Integrations
