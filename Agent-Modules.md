@@ -2,6 +2,7 @@
 - Critic - Self-validation via tests or review
 - Curriculum - Task planning
 - Environment - Interactions with environment (GitHub)
+- Logger - Logging & recording of agent actions
 - Memory - Storage of observed events
 - Payments - Sending & receiving payments
 - Reflection - Reflecting on observations
