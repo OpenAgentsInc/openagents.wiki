@@ -22,7 +22,7 @@
 
 ### How payments are split
 - Each agent can has its own revenue split
-- Any part of an [agent module](https://github.com/OpenAgentsInc/openagents/wiki/Agent-Modules) may have an associated cost
+- Any part of an [agent module](https://github.com/OpenAgentsInc/openagents/wiki/Agent-Modules) may have an associated cost that is paid to one or more contributors
 
 ### Limitations
 - Credit card top-ups:
