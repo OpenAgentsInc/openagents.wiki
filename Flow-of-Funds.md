@@ -1,5 +1,6 @@
-### Objective
-Pay bitcoin to as many people as possible, as much as possible, as fast as possible, with the easiest user experience.
+### Objectives
+- Pay bitcoin to as many people as possible, as much as possible, as fast as possible, with the easiest user experience.
+- Make it as easy as possible for end-users to pay for agent usage.
 
 ### Who pays: agent users
 - Individual users paying for agent usage via our self-serve web platform
@@ -18,6 +19,10 @@ Pay bitcoin to as many people as possible, as much as possible, as fast as possi
 - Users maintain a balance and can top up with Bitcoin, Lightning or credit card
 - Contributors earn sats that get added to their balance
 - Contributors can withdraw their balance via Bitcoin or Lightning
+
+### How payments are split
+- Each agent can has its own revenue split
+- Any part of an [agent module](https://github.com/OpenAgentsInc/openagents/wiki/Agent-Modules) may have an associated cost
 
 ### Limitations
 - Credit card top-ups:
