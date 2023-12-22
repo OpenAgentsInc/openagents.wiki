@@ -2,7 +2,8 @@
 Pay bitcoin to as many people as possible, as much as possible, as fast as possible, with the easiest user experience.
 
 ### Who pays
-Payments come from users of agents.
+- Individual users paying for agent usage via our self-serve web platform
+- Companies buying agent usage in bulk
 
 ### Who gets paid
 - Compute providers
