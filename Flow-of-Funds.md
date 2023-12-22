@@ -1,11 +1,11 @@
 ### Objective
 Pay bitcoin to as many people as possible, as much as possible, as fast as possible, with the easiest user experience.
 
-### Who pays
+### Who pays: agent users
 - Individual users paying for agent usage via our self-serve web platform
 - Companies buying agent usage in bulk
 
-### Who gets paid
+### Who gets paid: contributors
 - Compute providers
 - Model authors
 - Data providers/curators
@@ -13,3 +13,8 @@ Pay bitcoin to as many people as possible, as much as possible, as fast as possi
 - App developers
 - Referrers
 - Educators
+
+### How payments are made
+- Users maintain a balance and can top up with Bitcoin, Lightning or credit card
+- Contributors earn sats that get added to their balance
+- Contributors can withdraw their balance via Bitcoin or Lightning
