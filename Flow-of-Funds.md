@@ -45,4 +45,4 @@
 ### Transparency
 
 - All payment code will remain open-source in this repo.
-- Anonymized/aggregate payment data will be visible on our public accounting dashboard
+- Anonymized/aggregate payment data will be visible on our public accounting dashboard.
