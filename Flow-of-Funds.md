@@ -23,6 +23,17 @@
 ### How payments are split
 - Each agent can has its own revenue split
 - Any part of an [agent module](https://github.com/OpenAgentsInc/openagents/wiki/Agent-Modules) may have an associated cost that is paid to one or more contributors
+- Example:
+  - Alice adds "Resolve GitHub Pull Request" to the agent Skills database. The skill uses a specific chain of calls to APIs, LLMs, and vector databases.
+  - Bob configures his AutoDev agent to use that skill. He pays 12000 sats (USD ~$5.00) to run the agent job.
+  - Alice earns 2000 sats because she assembled the skill.
+  - Carol earns 1000 sats for providing compute for the vector embeddings and open model calls via her [workerbee](https://github.com/OpenAgentsInc/workerbee) client.
+  - Dave earns 500 sats because his API key was used for the one call to GPT-4.
+  - Eve earns 120 sats because she referred Alice to sign up months ago.
+  - Frank earns 120 sats because he referred Bob to sign up yesterday.
+  - Grace earns 300 sats because her finetuned model was used in the skill flow.
+  - Heidi earns 300 sats because her custom dataset was used in the skill flow.
+  - OpenAgents keeps the rest because we're a business and want to grow our bitcoin stack too!
 
 ### Limitations
 - Credit card top-ups:
