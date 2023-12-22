@@ -18,3 +18,14 @@ Pay bitcoin to as many people as possible, as much as possible, as fast as possi
 - Users maintain a balance and can top up with Bitcoin, Lightning or credit card
 - Contributors earn sats that get added to their balance
 - Contributors can withdraw their balance via Bitcoin or Lightning
+
+### Limitations
+- Credit card top-ups:
+  - May require additional verification
+  - May not be withdrawn via Bitcoin/Lightning
+  - Will not be refunded
+- Withdrawals may be disabled on a per-user basis for compliance reasons
+
+### Transparency
+
+All payment code will remain open-source in this repo.
