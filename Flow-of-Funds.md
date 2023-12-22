@@ -21,7 +21,7 @@
 - Contributors can withdraw their balance via Bitcoin or Lightning
 
 ### How payments are split
-- Each agent can has its own revenue split
+- Each agent can have its own revenue split
 - Any part of an [agent module](https://github.com/OpenAgentsInc/openagents/wiki/Agent-Modules) may have an associated cost that is paid to one or more contributors
 - Example:
   - Alice adds "Resolve GitHub Pull Request" to the agent Skills database. The skill uses a specific chain of calls to APIs, LLMs, and vector databases.
