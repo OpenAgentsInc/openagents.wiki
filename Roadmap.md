@@ -10,6 +10,8 @@
   * Rev-share split between brain editors, compute providers, referrers, & agent owners
 
 ## Later
+- L402 integration
+- Nostr integration
 
 ## Eventually
 
