@@ -8,6 +8,8 @@
   * Prompts, memory modules
 * Users can pay agents
   * Rev-share split between brain editors, compute providers, referrers, & agent owners
+* Create your own agent, specify your own revenue splits
+* Referrals: earn 1% of your referrals' spend for 1 year
 
 ## Later
 - L402 integration
