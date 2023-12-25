@@ -12,9 +12,11 @@
 * Referrals: earn 1% of your referrals' spend for 1 year
 
 ## Later
+- Agent marketplace
 - [L402](https://docs.lightning.engineering/the-lightning-network/l402) integration
 - [Nostr](https://nostr.com/) integration
 - Open Agent protocol
+- Guilds
 
 ## Eventually
 
