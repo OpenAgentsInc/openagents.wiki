@@ -18,4 +18,4 @@
 * Atlantis
 * Hyperbitcoinization
 * Spacecraft
-* Kardashev++
+* Kardashev ascent
