@@ -13,7 +13,7 @@
 
 ## Later
 - [L402](https://docs.lightning.engineering/the-lightning-network/l402) integration
-- Nostr integration
+- [Nostr](https://nostr.com/) integration
 - Open Agent protocol
 
 ## Eventually
