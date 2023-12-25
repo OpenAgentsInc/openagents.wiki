@@ -12,7 +12,7 @@
 * Referrals: earn 1% of your referrals' spend for 1 year
 
 ## Later
-- L402 integration
+- [L402](https://docs.lightning.engineering/the-lightning-network/l402) integration
 - Nostr integration
 - Open Agent protocol
 
