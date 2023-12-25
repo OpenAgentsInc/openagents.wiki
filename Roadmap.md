@@ -12,6 +12,7 @@
   * All other [modules](https://github.com/OpenAgentsInc/openagents/wiki/Agent-Modules) based on user demand
 * Users pay agents
   * Rev-share split between brain editors, compute providers, referrers, & agent owners
+  * More details in [Flow of Funds](https://github.com/OpenAgentsInc/openagents/wiki/Flow-of-Funds)
 * Create your own agent, specify your own revenue splits
 * Referrals: earn 1% of your referrals' spend for 1 year
 
