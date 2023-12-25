@@ -1,7 +1,7 @@
 ## January MVP
 
-* Homepage has chat with Concierge agent
-* Authed users can chat with AutoDev
+* Chat with Concierge agent (homepage; guests)
+* Chat with AutoDev (authed users)
   * Connects to your GitHub repo
   * Audits code, comments on issues, makes commits, submits pull requests
 * Inspect & edit agent brains (Concierge & AutoDev): 
