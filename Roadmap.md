@@ -12,7 +12,7 @@
 ## Later
 - L402 integration
 - Nostr integration
-- Open Agent protocol(?)
+- Open Agent protocol
 
 ## Eventually
 
