@@ -6,6 +6,7 @@ We're developing AgentGraph in this repo and will extract it to a standalone npm
 
 ## Tech
 - HTML Canvas
+- React
 - TypeScript
 - Zustand
 - use-gesture
