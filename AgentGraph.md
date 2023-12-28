@@ -16,5 +16,6 @@ We're developing AgentGraph in this repo and will extract it to a standalone npm
 - `<Canvas />` component fills available space with auto-resizing web canvas
 - `<Node />` 
 
-
-
+## Todos
+- [x] Draggable Nodes on Canvas
+- [ ] Arrows connecting nodes with entry `next_node`
