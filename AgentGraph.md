@@ -6,3 +6,4 @@ We're developing AgentGraph in this repo and will extract it to a standalone npm
 - HTML Canvas
 - Zustand
 - react-spring
+- Radix/shad UI
