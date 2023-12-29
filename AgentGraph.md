@@ -26,7 +26,8 @@ We're developing AgentGraph in this repo and will extract it to a standalone npm
 
 ## Todos
 - [x] Draggable Nodes on Canvas
-- [ ] Fields as text inputs
+- [x] Fields as text inputs
+- [ ] Fields editable
 - [ ] Nodes collapsible
 - [ ] Arrows connecting nodes with entry `next_node`
 - [ ] Nodes can be reordered
