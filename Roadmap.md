@@ -29,6 +29,7 @@
 
 * CAD
 * Robotics
+* NASDAQ
 * Atlantis
 * Hyperbitcoinization
 * Spacecraft
