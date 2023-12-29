@@ -16,6 +16,13 @@ We're developing AgentGraph in this repo and will extract it to a standalone npm
 ## Misc architecture
 - `<Canvas />` component fills available space with auto-resizing web canvas
 - `<Node />` 
+  - each field is a `path` that may be visible or hidden
+  - from paths a `Tree` is built
+  - TreeWrapper loops through tree, rendering relevant Control or a Folder
+  - Control decides which component to render based on the path
+- `<Component />` can be one of
+  - Boolean, Button, String, Select
+
 
 ## Todos
 - [x] Draggable Nodes on Canvas
