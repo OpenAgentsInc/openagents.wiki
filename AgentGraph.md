@@ -2,7 +2,7 @@ AgentGraph is our node graph GUI library for visualizing and editing AI agent wo
 
 We're developing AgentGraph in this repo and will extract it to a standalone npm package once it's usable by other projects.
 
-![preview](https://github.com/OpenAgentsInc/openagents/assets/14167547/58b324a9-c7cf-499d-a51e-84b8d8f0d11c)
+![etc](https://github.com/OpenAgentsInc/openagents/assets/14167547/dbb9ac4a-e313-4e48-bf19-dd345f5ca785)
 
 ## Tech
 - HTML Canvas
