@@ -27,6 +27,7 @@ We're developing AgentGraph in this repo and will extract it to a standalone npm
 ## Todos
 - [x] Draggable Nodes on Canvas
 - [x] Fields as text inputs
+- [ ] Concierge agent chat uses Nodes
 - [ ] Fields editable
 - [ ] Nodes collapsible
 - [ ] Arrows connecting nodes with entry `next_node`
