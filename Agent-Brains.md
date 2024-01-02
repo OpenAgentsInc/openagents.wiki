@@ -6,7 +6,7 @@ The similarity search node should have an associated Brain model, which itself c
 
 We next need a Brain node and model.
 
-Brain can have many strings of data.
+Brain can have many strings of data (datapoints).
 
 Brain node should look like a list of inputs. Should have a plus icon for adding more, or ability to edit/delete data.
 
