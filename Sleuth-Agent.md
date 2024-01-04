@@ -1,3 +1,10 @@
+## Objectives
+- Enable the public to ask questions about the Epstein court material
+- Enable AI agents to supplement the knowledge base with info collected from around the internet
+
+## Deliverables
+- A public chat agent anyone can interact with (no registration needed)
+
 - Make sense of docs
 - Supplement with external info
 
@@ -6,5 +13,3 @@
 - [x] Similarity search over embeddings
 - [ ] Build Brain from embeddings
 
-## Deliverables
-- A public chat agent anyone can interact with (no registration needed)
