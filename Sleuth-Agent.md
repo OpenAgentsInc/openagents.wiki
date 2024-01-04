@@ -10,4 +10,4 @@
 - [x] Convert PDF to vector embeddings
 - [x] Similarity search over embeddings
 - [ ] Build Brain from embeddings
-
+- [ ] Payment flows
