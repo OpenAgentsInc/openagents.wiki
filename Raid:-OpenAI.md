@@ -10,7 +10,7 @@ Rationale explained in [episode 1](https://twitter.com/OpenAgentsInc/status/1721
   - "GPT Builder" → "Agent Builder"
   - Components
     - Page: `<AgentBuilder />`
-    - `<BuilderHeader />` and two `<Chat />`s, one to create and one Preview
+    - `<BuilderHeader />` and two `<ChatPane />`s, one to create and one Preview
       - `<ChatBar />` with uploads enabled or no
 - https://chat.openai.com/g/g-5TcGETtJN-epsteingpt - https://openagents.com/agent/2
   - The shared agent page; shows view or edit based on user being owner or no
