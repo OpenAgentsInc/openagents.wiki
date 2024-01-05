@@ -8,3 +8,15 @@ Rationale explained in [episode 1](https://twitter.com/OpenAgentsInc/status/1721
 
 - https://chat.openai.com/gpts/editor → https://openagents.com/build
   - "GPT Builder" → "Agent Builder"
+  - Components
+    - Page: `<AgentBuilder />`
+    - `<BuilderHeader />` and two `<Chat />`s, one to create and one Preview
+      - `<ChatBar />` with uploads enabled or no
+- Agent has:
+  - name
+  - description
+  - instructions
+  - conversation starters
+  - knowledge (files)
+  - capabilities (web browsing, DALLE image-gen, code interpreter)
+  - actions (functions)
