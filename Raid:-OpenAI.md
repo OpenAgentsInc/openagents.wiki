@@ -6,7 +6,7 @@ Rationale explained in [episode 1](https://twitter.com/OpenAgentsInc/status/1721
 
 ## Mapping theirs to ours
 
-- https://chat.openai.com/gpts/editor → https://openagents.com/build
+- https://chat.openai.com/gpts/editor → https://openagents.com/builder
   - "GPT Builder" → "Agent Builder"
   - Components
     - Page: `<AgentBuilder />`
