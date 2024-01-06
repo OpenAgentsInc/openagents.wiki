@@ -6,6 +6,9 @@ Rationale explained in [episode 1](https://twitter.com/OpenAgentsInc/status/1721
 
 ## Mapping theirs to ours
 
+- https://chat.openai.com/gpts/mine → https://openagents.com/agents
+  - See available agents, including yours if logged in
+  - And button to Create Agent that goes to /builder
 - https://chat.openai.com/gpts/editor → https://openagents.com/builder
   - "GPT Builder" → "Agent Builder"
   - Components
