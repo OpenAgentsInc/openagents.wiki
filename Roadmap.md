@@ -2,7 +2,7 @@
 
 - [x] Chat with Concierge agent 
   - [x] On homepage; helps guests get oriented
-- [ ] Chat with [Sleuth](https://github.com/OpenAgentsInc/openagents/wiki/Sleuth-Agent)
+- [x] Chat with [Sleuth](https://github.com/OpenAgentsInc/openagents/wiki/Sleuth-Agent)
 - [ ] Chat with AutoDev
   - [ ] Connects to your GitHub repo
   - [ ] Audits code, comments on issues, makes commits, submits pull requests
