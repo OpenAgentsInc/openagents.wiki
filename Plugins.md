@@ -8,7 +8,7 @@ Examples:
 
 Tech:
 - WASM via [Extism](https://extism.org/)
-  - Enables plugins to be written in ~10 languages and consumed in either our Laravel backend or React frontend
+  - Enables plugins to be written in ~10 languages and consumed in either our Laravel backend or React frontend (or any third-party apps)
 - [L402](https://github.com/lightninglabs/L402) for distributed bitcoin payments
   - Good [intro](https://github.com/lightninglabs/L402/blob/master/introduction.md)
 
