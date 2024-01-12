@@ -11,3 +11,8 @@ Tech:
   - Enables plugins to be written in ~10 languages and consumed in either our Laravel backend or React frontend
 - [L402](https://github.com/lightninglabs/L402) for distributed bitcoin payments
   - Good [intro](https://github.com/lightninglabs/L402/blob/master/introduction.md)
+
+Structure:
+- The plugin registry will itself be a plugin (See [plugin-registry](https://github.com/OpenAgentsInc/plugin-registry) repo)
+  - May fetch available plugins from Nostr
+- Initial buildout in [playground](https://github.com/OpenAgentsInc/playground) repo (Tauri app)
