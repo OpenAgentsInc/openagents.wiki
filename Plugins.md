@@ -2,6 +2,9 @@ Brainstorming a plugin system.
 
 Examples:
 - Each of our [agent modules](https://github.com/OpenAgentsInc/openagents/wiki/Agent-Modules) could comprise multiple plugins
+  - Actions
+    - Given a code snippet, check to see if it is valid code
+    - Given a PHPUnit test, check to see if it passes
 
 Tech:
 - WASM via [Extism](https://extism.org/)
