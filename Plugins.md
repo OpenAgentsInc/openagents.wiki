@@ -16,5 +16,7 @@ Structure:
 - The plugin registry will itself be a plugin (See [plugin-registry](https://github.com/OpenAgentsInc/plugin-registry) repo)
   - May fetch available plugins from Nostr
 - Initial buildout in [playground](https://github.com/OpenAgentsInc/playground) repo (Tauri app)
-- Plugin registry website will be a web app separate subdomain, plugins.openagents.com
-  - HTMX/Rust app?
+  - Now being pulled into Laravel app
+- ~~Plugin registry website will be a web app separate subdomain, plugins.openagents.com~~
+  - ~~HTMX/Rust app?~~
+  - Nah we'll do this in Laravel now we know we can reliably load WASM/Extism plugins there
