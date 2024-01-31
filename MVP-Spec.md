@@ -4,7 +4,7 @@
 ### Why
 - The current generation of AI agents suck: most are demoware or vaporware
   - Demoware: has a nice demo that seems to work well for one thing but isn't generalizable or reproducible
-  - Vaporware: hype without verifiably working software, maybe closed-source & hidden behind waitlists; "trust us bro"
+  - Vaporware: hype without verifiably working software, maybe closed-source / hidden behind waitlists; "trust us bro"
 
 ### Features
 - See a directory of WASM plugins
