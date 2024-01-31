@@ -16,4 +16,4 @@
 - List a WASM plugin
 - See a directory of plugins
 - Compose multiple plugins into an agent
-- Run the agent via UI or API
+- Run any agent via UI or API
