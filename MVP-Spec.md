@@ -1,5 +1,5 @@
 ## What
-"Get paid to build AI agents that don't suck"
+- Get paid to build AI agents that don't suck
 
 ### Why
 - The current generation of AI agents mostly suck: they're either demoware or vaporware
