@@ -1,4 +1,4 @@
-(not up to date)
+# Outdated, see [MVP Spec](https://github.com/OpenAgentsInc/openagents/wiki/MVP-Spec)
 
 ## January MVP
 
