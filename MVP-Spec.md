@@ -11,3 +11,9 @@
 
 ### ETA
 * When it's ready
+
+### Features
+- List a WASM plugin
+- See a directory of plugins
+- Compose multiple plugins into an agent
+- Run the agent via UI or API
