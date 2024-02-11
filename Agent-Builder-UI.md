@@ -23,3 +23,10 @@ Array String Loop
 
 
 Data block . . parse block
+
+
+---
+
+Noting I need to distinguish between PLUGINS (Extism) and other types of agent nodes we'll call BLOCKS
+
+Like parsing . . . or other logic loop stuff
