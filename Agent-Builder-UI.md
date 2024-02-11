@@ -19,3 +19,7 @@ k now plugins good, need some thing for handling array to string . . . loop thru
 
 
 Array String Loop
+
+
+
+Data block . . parse block
