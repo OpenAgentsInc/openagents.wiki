@@ -30,3 +30,12 @@ Data block . . parse block
 Noting I need to distinguish between PLUGINS (Extism) and other types of agent nodes we'll call BLOCKS
 
 Like parsing . . . or other logic loop stuff
+
+---
+
+What's missing?
+- Run any individual plugin on the graph and see its output
+- A button to click to run the whole flow
+- Connect the arraystringloop
+- A way to save and load the block flows
+- Nicer UI for collecting prompt
