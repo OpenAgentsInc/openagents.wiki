@@ -71,3 +71,4 @@
 71. [PHP Host Functions](https://twitter.com/OpenAgentsInc/status/1754643881172328732)
 72. [LLM Inference Plugin](https://twitter.com/OpenAgentsInc/status/1755001183784075769)
 73. [Agent Builder UI](https://twitter.com/OpenAgentsInc/status/1757111834857926954)
+74. [Run Plugin Node](https://twitter.com/OpenAgentsInc/status/1757172886173827116)
