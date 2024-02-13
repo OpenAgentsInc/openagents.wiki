@@ -35,7 +35,8 @@ Like parsing . . . or other logic loop stuff
 
 What's missing?
 - DONE: Run any individual plugin on the graph and see its output
-- A button to click to run the whole flow
+- DONE: A button to click to run the whole flow
+- DONE: Load the block flows
+- Nicer UI for collecting prompt / show response
 - Connect the arraystringloop
-- A way to save and load the block flows
-- Nicer UI for collecting prompt
+- A way to save lock flows
