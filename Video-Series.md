@@ -72,3 +72,4 @@
 72. [LLM Inference Plugin](https://twitter.com/OpenAgentsInc/status/1755001183784075769)
 73. [Agent Builder UI](https://twitter.com/OpenAgentsInc/status/1757111834857926954)
 74. [Run Plugin Node](https://twitter.com/OpenAgentsInc/status/1757172886173827116)
+75. [Run All Plugins](https://twitter.com/OpenAgentsInc/status/1757507045022945510)
