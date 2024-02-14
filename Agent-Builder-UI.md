@@ -34,9 +34,9 @@ Like parsing . . . or other logic loop stuff
 ---
 
 What's missing?
-- DONE: Run any individual plugin on the graph and see its output
-- DONE: A button to click to run the whole flow
-- DONE: Load the block flows
+- **DONE**: Run any individual plugin on the graph and see its output
+- **DONE**: A button to click to run the whole flow
+- **DONE**: Load the block flows
 - Nicer UI for collecting prompt / show response
 - Connect the arraystringloop
 - A way to save lock flows
