@@ -6,7 +6,7 @@ It borrows concepts from flow-based programming and visual scripting projects li
 - **Node** - The fundamental unit of construction within the language. Nodes can represent a wide array of functionalities, including but not limited to:
   - **API Endpoints**: For interacting with web services.
   - **WASM Plugins**: For executing WebAssembly modules.
-  - **Control Flow / Logic**: For directing the execution path through conditional statements, loops, and decision-making constructs.
+  - **Control Flow**: For directing the execution path through conditional statements, loops, and decision-making constructs.
   - **Data Parsing**: For transforming and managing data.
   - **Third-party Integrations**: For leveraging external services and systems.
   Each node interacts with others via defined interfaces called Pins, facilitating a modular and flexible design approach.
