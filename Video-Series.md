@@ -74,3 +74,4 @@
 74. [Run Plugin Node](https://twitter.com/OpenAgentsInc/status/1757172886173827116)
 75. [Run All Plugins](https://twitter.com/OpenAgentsInc/status/1757507045022945510)
 76. [Hello Connie](https://twitter.com/OpenAgentsInc/status/1757845747259638222)
+77. [Chat UI Buildout](https://twitter.com/OpenAgentsInc/status/1758212579225219464)
