@@ -15,6 +15,5 @@ We are building a visual scripting language for AI agent workflows, leveraging c
 - **Edge** - Connects pins across nodes, defining data flow and control paths.
 - **Variable** - Stores and manages data, with scope defined as global or local.
 - **Event** - Initiates workflow actions, categorized as user input or system events.
-- **Comment/Annotation** - Provides documentation for parts of the graph, enhancing clarity and maintainability.
 
 This taxonomy underscores a modular, flexible design approach, enabling the creation and management of complex AI agent workflows.
