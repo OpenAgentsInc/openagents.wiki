@@ -1,4 +1,4 @@
-We are building a visual scripting language for AI agent workflows, leveraging concepts from flow-based programming and Unreal Engine blueprints.
+We are building a visual scripting language for AI agent workflows.
 
 ### Taxonomy:
 - **Graph** - Represents a workflow's logic and data flow using interconnected nodes and pins.
