@@ -3,6 +3,7 @@ We are building a visual scripting language for AI agent workflows.
 It borrows concepts from flow-based programming and visual scripting projects like Unreal Engine blueprints.
 
 ### Taxonomy:
+- **Edge** - The connection between pins across different nodes, representing the actual data flow or control signal transmission path.
 - **Graph** - A diagram of nodes and pins representing a workflow's execution logic and data flow.
 - **Node** - The fundamental building block. Can include:
   - **API Endpoints**: For interacting with web services.
