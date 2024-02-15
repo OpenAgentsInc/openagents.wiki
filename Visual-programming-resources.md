@@ -1,2 +1,3 @@
 - [unit.land](https://unit.land/) - nice
 - [Python Flow-Based Visual Programming Editor](https://www.youtube.com/watch?v=8aOn9OsvlXY) - youtube demo
+- [Unreal Engine Blueprint Fundamentals](https://www.youtube.com/watch?v=IipvT6aGinM&list=PL2A3wMhmbeAq3WOT7kQ0EGby1YMb0zj5_) - visual scripting crash course
