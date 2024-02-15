@@ -3,6 +3,7 @@ We are building a visual scripting language for AI agent workflows.
 It borrows concepts from flow-based programming and visual scripting projects like Unreal Engine blueprints.
 
 ### Taxonomy:
+- **Graph** - A diagram of nodes and pins representing a workflow's execution logic and data flow.
 - **Node** - The fundamental building block. Can include:
   - **API Endpoints**: For interacting with web services.
   - **WASM Plugins**: For executing WebAssembly modules.
@@ -13,4 +14,3 @@ It borrows concepts from flow-based programming and visual scripting projects li
 - **Pin** - Interface point on a node, enabling data transmission and execution command flow across nodes. Defines relationships and pathways for information and control signal movement within a workflow.
   - **Input Pin**: Allows data to be received into a node, serving as the entry point for data or control signals.
   - **Output Pin**: Enables a node to send data out, propagating results, signals, or control flow to subsequent nodes.
-- **Graph** - A diagram of nodes and pins representing the workflow's execution logic and data flow.
