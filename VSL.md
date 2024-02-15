@@ -14,6 +14,4 @@ We are building a visual scripting language for AI agent workflows.
   - **Output Pin**: Sends out data, results, or control signals.
 - **Edge** - Connects pins across nodes, defining data flow and control paths.
 - **Variable** - Stores and manages data, with scope defined as global or local.
-- **Event** - Initiates workflow actions, categorized as user input or system events.
-
-This taxonomy underscores a modular, flexible design approach, enabling the creation and management of complex AI agent workflows.
+- **Event** - Initiates workflow actions, for example user input or system events.
