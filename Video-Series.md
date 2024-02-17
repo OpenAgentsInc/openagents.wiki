@@ -75,3 +75,7 @@
 75. [Run All Plugins](https://twitter.com/OpenAgentsInc/status/1757507045022945510)
 76. [Hello Connie](https://twitter.com/OpenAgentsInc/status/1757845747259638222)
 77. [Chat UI Buildout](https://twitter.com/OpenAgentsInc/status/1758212579225219464)
+78. [Installing Livewire](https://twitter.com/OpenAgentsInc/status/1758497309694767509)
+79. [Livewire Agent Chat](https://twitter.com/OpenAgentsInc/status/1758511214253031692)
+80. [Streaming Plugin Status](https://twitter.com/OpenAgentsInc/status/1758640475819655189)
+81. [Streaming LLM Response](https://twitter.com/OpenAgentsInc/status/1758659094578340054)
