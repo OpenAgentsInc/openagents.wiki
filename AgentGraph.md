@@ -1,4 +1,4 @@
-We are building a visual scripting language for AI agent workflows.
+AgentGraph is a visual scripting language for AI agent workflows.
 
 ### Taxonomy:
 - **Graph** - Represents a workflow's logic and data flow using interconnected nodes and pins.
