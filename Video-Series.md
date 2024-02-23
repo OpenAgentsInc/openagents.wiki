@@ -80,3 +80,4 @@
 80. [Streaming Plugin Status](https://twitter.com/OpenAgentsInc/status/1758640475819655189)
 81. [Streaming LLM Response](https://twitter.com/OpenAgentsInc/status/1758659094578340054)
 82. [Nostr Login](https://twitter.com/OpenAgentsInc/status/1759695706611146859)
+83. [Multimodal Chat](https://twitter.com/OpenAgentsInc/status/1761082689095090180)
