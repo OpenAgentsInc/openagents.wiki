@@ -81,3 +81,4 @@
 81. [Streaming LLM Response](https://twitter.com/OpenAgentsInc/status/1758659094578340054)
 82. [Nostr Login](https://twitter.com/OpenAgentsInc/status/1759695706611146859)
 83. [Multimodal Chat](https://twitter.com/OpenAgentsInc/status/1761082689095090180)
+84. [Exploring Mistral Large](https://twitter.com/OpenAgentsInc/status/1762189301192835112)
