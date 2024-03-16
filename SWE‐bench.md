@@ -7,4 +7,18 @@
   * Blog: [Devin SWE-bench summary](https://www.cognition-labs.com/post/swe-bench-technical-report)
   * GitHub: [Devin SWE-bench results & evaluation harness](https://github.com/CognitionAI/devin-swebench-results)
 
+## Objective
+
+This is what we want to beat:
+
 ![](https://assets-global.website-files.com/65f30674a34857d100420d82/65f32b86aa65c0d20b45ac11_Screenshot%202024-03-14%20at%201.52.58%20PM.png)
+
+## Strategy
+
+- Analyze Devin's results repo
+  - What are the patterns of success/failure?
+  - What can we learn of their approach?
+    - Agentic loop with GPT-4, RAG, and ___?
+  - What would be needed for success?
+
+
