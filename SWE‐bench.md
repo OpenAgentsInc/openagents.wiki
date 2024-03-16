@@ -26,3 +26,6 @@ This is what we want to beat:
 - [ ] Extend OpenAgents.com frontpage chat to allow chatting with the devin-swebench-results repo
   - [ ] Add semantic route / flag 
   - [ ] Build knowledge base of repo 
+  - [ ] Iterate until deriving useful insights re algorithm worth implementing
+- [ ] Extend OA chat with initial algorithm 
+- [ ] Iterate until solving an issue Devin didn't, etc.
