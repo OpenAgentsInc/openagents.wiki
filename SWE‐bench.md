@@ -1,4 +1,4 @@
-# Background
+## Background
 
 * [SWE-bench](https://www.swebench.com) is a benchmark suite for real-world software engineering.
   * "Can Language Models Resolve Real-World GitHub Issues?"
