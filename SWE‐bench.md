@@ -2,7 +2,7 @@
   * "Can Language Models Resolve Real-World GitHub Issues?"
 * [Cognition Labs / Devin](https://www.cognition-labs.com/introducing-devin) just claimed a 13.86% success rate.
   * It's not "official" til it's on the swebench.com leaderboard
-  * Devin blog: [technical report]((https://www.cognition-labs.com/post/swe-bench-technical-report))
+  * Blog: [Devin SWE-bench summary](https://www.cognition-labs.com/post/swe-bench-technical-report)
   * GitHub: [Devin SWE-bench results & evaluation harness](https://github.com/CognitionAI/devin-swebench-results)
 
 This is what we want to beat:
