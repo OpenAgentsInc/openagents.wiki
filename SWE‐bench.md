@@ -23,4 +23,4 @@ This is what we want to beat:
 
 ## Implementation
 
--[ ] Extend OpenAgents.com frontpage chat to allow chatting with the devin-swebench-results repo
+- [ ] Extend OpenAgents.com frontpage chat to allow chatting with the devin-swebench-results repo
