@@ -21,4 +21,6 @@ This is what we want to beat:
     - Agentic loop with GPT-4, RAG, and ___?
   - What would be needed for success?
 
+## Implementation
 
+-[ ] Extend OpenAgents.com frontpage chat to allow chatting with the devin-swebench-results repo
