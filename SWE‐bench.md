@@ -19,7 +19,7 @@ This is what we want to beat:
   - What are the patterns of success/failure?
   - What can we learn of their approach?
     - Agentic loop with GPT-4, RAG, and ___?
-  - What would be needed for success?
+  - What architecture/algorithms are needed for success - and how best to build them?
 
 ## Implementation
 
