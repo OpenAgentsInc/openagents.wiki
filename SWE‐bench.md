@@ -30,7 +30,7 @@ This is what we want to beat:
 ## Scratchpad
 ```
 python run_api.py \
-    --dataset_name_or_path ../data/swe-bench-dev \
+    --dataset_name_or_path princeton-nlp/SWE-bench \
     --split test \
     --model_name_or_path gpt-4-0613 \
     --output_dir results \
