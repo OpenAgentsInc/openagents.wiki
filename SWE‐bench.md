@@ -26,3 +26,14 @@ This is what we want to beat:
 - [ ] Set up benchmark
 - [ ] Run basic agent to get an initial benchmark
 - [ ] Iterate until solving an issue Devin didn't
+
+## Scratchpad
+```
+python inference/run_api.py \
+    --dataset_name_or_path ../data/swe-bench-dev.json \
+    --split test \
+    --model_name_or_path gpt-4-0613 \
+    --output_dir results \
+    --model_args "temperature=0.7;top_p=0.95" \
+    --max_cost 200
+```
