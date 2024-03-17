@@ -34,6 +34,6 @@ python run_api.py \
     --split test \
     --model_name_or_path gpt-4-0613 \
     --output_dir results \
-    --model_args "temperature=0.7;top_p=0.95" \
+    --model_args "temperature=0.7,top_p=0.95" \
     --max_cost 200
 ```
