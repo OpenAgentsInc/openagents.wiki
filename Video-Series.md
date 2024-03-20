@@ -84,3 +84,4 @@
 84. [Exploring Mistral Large](https://twitter.com/OpenAgentsInc/status/1762189301192835112)
 85. [API Design](https://twitter.com/OpenAgentsInc/status/1762596179643371596)
 86. [MVP Launch](https://twitter.com/OpenAgentsInc/status/1768668266203902214)
+87. [Meta-Agent's First Upgrade](https://twitter.com/OpenAgentsInc/status/1770549462219329656)
