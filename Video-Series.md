@@ -85,3 +85,4 @@
 85. [API Design](https://twitter.com/OpenAgentsInc/status/1762596179643371596)
 86. [MVP Launch](https://twitter.com/OpenAgentsInc/status/1768668266203902214)
 87. [Meta-Agent's First Upgrade](https://twitter.com/OpenAgentsInc/status/1770549462219329656)
+88. [Nostr KV Storage Plugin](https://twitter.com/OpenAgentsInc/status/1771282518630699184)
