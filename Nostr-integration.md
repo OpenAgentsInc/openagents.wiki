@@ -34,6 +34,10 @@
     - Can be used to run custom code that is not compile to extism runtime
     - Can be used for code-gen         
 - [ ] Finalize and propose a job request type for the OpenAgents protocol in the NIPs repo
+- [ ] Encryption
+    - Some Jobs might have sensitive inputs and outputs. There should be a way to specify optional encryption to make the data readable only to certain trusted nodes and not to everyone connected to the nostr relays.
+    - NIP-90 supports encryption
+    - Ideally it should encrypt the job for a group of several nodes (eg. all nodes owned by a trusted party) to keep the protocol flexible
 
 ## Overview
 ![image](https://github.com/OpenAgentsInc/openagents/assets/4943530/4cc36c7b-b86f-4feb-8678-85a434e6d37b)
