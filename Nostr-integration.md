@@ -2,7 +2,7 @@
 
 ## Roadmap
 
-- [x] PoC implementation of node-to-node protocol based on on [NIP-90](https://github.com/nostr-protocol/nips/blob/master/90.md)
+- [x] PoC implementation of node-to-node protocol based on on [NIP-90](https://github.com/nostr-protocol/nips/blob/master/90.md)  :  https://github.com/OpenAgentsInc/nostr-poc
 - [ ] `openagents/runtime` image
     - A docker image exposing the basic tools needed for an OpenAgents node (eg. nostr connector)
 - [ ] `openagents/extism-runtime` image
