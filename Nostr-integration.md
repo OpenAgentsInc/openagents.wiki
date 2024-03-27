@@ -91,4 +91,4 @@ TBD but should be similar to `extism agent developer` with  the additional requi
 
 
 ## Execution flow
-See [NIP90-5003-draft.md](TBD)
+See [NIP90-5003-draft.md](https://github.com/OpenAgentsInc/nostr-poc/blob/master/NIP90-5003-draft.md)
