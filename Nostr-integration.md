@@ -1,5 +1,4 @@
 
-# Nostr Integration 
 
 ## Roadmap
 
