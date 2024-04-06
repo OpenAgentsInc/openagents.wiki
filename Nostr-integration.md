@@ -3,9 +3,9 @@
 ## Roadmap
 
 - [x] PoC implementation of node-to-node protocol based on on [NIP-90](https://github.com/nostr-protocol/nips/blob/master/90.md)  :  https://github.com/OpenAgentsInc/nostr-poc
-- [ ] `openagents/runtime` image
-    - A docker image exposing the basic tools needed for an OpenAgents node (eg. nostr connector)
-- [ ] `openagents/extism-runtime` image
+- [x] `openagents gRPC services`
+    - grpc services exposing basic tools needed for an OpenAgents node (eg. nostr connector)
+- [x] `openagents/extism-runtime` image
     - A docker image based on `openagents/runtime` that runs jobs defined as a main extism plugin and a list of dependencies
 - [ ] Finalize first version of OpenAgents node-to-node protocol
 - [ ] Define a way for a node to be registered at OpenAgents and act as an entry node for a certain task
