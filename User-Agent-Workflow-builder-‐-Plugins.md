@@ -12,7 +12,7 @@ Each event can call a node (extism plugin). The steps can also be prompts for th
 
 The nodes run on Nostr and are always listening for a request (job).
 
-The agent workflow is complete once all steps have been completed.
+The agent workflow is complete once all steps have been completed and final output is returned.
 
 
 # How we use Nostr
