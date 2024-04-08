@@ -6,7 +6,7 @@ The steps are user programmable.
 
 The agent starts from the first step and moves to the next one as soon as the previous step is completed.
 
-At each step it sends an event to Nostr.
+Each step sends an event to Nostr.
 
 Each event can call a node (extism plugin). The steps can also be prompts for the AI ​​model. AI models can run on extism plugins or can be standalone nodes.
 
