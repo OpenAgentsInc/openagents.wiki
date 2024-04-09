@@ -14,6 +14,20 @@ The nodes run on Nostr and are always listening for a request (job).
 
 The agent workflow is complete once all steps have been completed and final output is returned.
 
+# Roadmap (Team review needed)
+
+1) Develop the UI.
+
+2) Develop CRUDs for plugin registry (XTP)
+
+3) Integration of UI with XTP
+
+4) Integration with nostr system by Riccardo
+
+5) Implementing Agent workflow (connecting the steps via ID through nostr events etc...)
+
+6) Implementing Agents-in-Agents (Agent as a step/node)
+
 
 # How we use Nostr
 
