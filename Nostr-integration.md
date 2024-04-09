@@ -10,7 +10,8 @@ The OpenAgents interface is the user interface that provides a webui to talk wit
 
 # Agents
 Generic/specialized LLM or traditional software that can use tools by constructing their triggering events and waiting for responses
-![image](https://github.com/OpenAgentsInc/openagents/assets/4943530/af708b6f-dbbe-491b-89f0-4211e8a15ce9)
+![image](https://github.com/OpenAgentsInc/openagents/assets/4943530/d9a5e448-98d5-4d09-9f10-70b1e2befe0b)
+
 
 # Nostr / Event Templates
 Parameterized templates to execute tools on the execution layer. 
