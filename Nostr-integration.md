@@ -77,7 +77,7 @@ On an higher level, these templates will just look like any other template, so t
 ## Roadmap
 
 - [x] PoC implementation of node-to-node protocol based on on [NIP-90](https://github.com/nostr-protocol/nips/blob/master/90.md)  :  https://github.com/OpenAgentsInc/nostr-poc
-- [x] `openagents gRPC services`
+- [x] ~~`openagents gRPC services`~~ OpenAgents Pool
     - grpc services exposing basic tools needed for an OpenAgents node (eg. nostr connector)
 - [x] `openagents/extism-runtime` image
     - A docker image based on `openagents/runtime` that runs jobs defined as a main extism plugin and a list of dependencies
@@ -87,17 +87,17 @@ On an higher level, these templates will just look like any other template, so t
     - LLM tool?
     - ???
 - [ ] Restore current OpenAgents behavior on top of the new protocol
-- [ ] Implement Event Auditors
-    - Initially only OpenAgents will be a trusted auditor, but more can be added in the future
-    - Auditors can be asked to verify and co-sign an event by the nodes
-    - Auditors can check things like 
-        - The user exists and has a paid subscription
-        - The user has enough funds to pay for the job
-        - The job is not a spam
-        - The job is only using allowed resources (eg. whitelisted images)
-        - The job is not malicious
-    - The auditors will publish an event with the result of the audit
-    - Nodes are free to ignore the audit results or decide which auditor to interrogate and trust
+- [ ] ~~Implement Event Auditors~~ **Pools, as source of trust, can handle this**
+    - ~~Initially only OpenAgents will be a trusted auditor, but more can be added in the future~~
+    - ~~Auditors can be asked to verify and co-sign an event by the nodes~~
+    - ~~Auditors can check things like~~
+        - ~~The user exists and has a paid subscription~~
+        - ~~The user has enough funds to pay for the job~~
+        - ~~The job is not a spam~~
+        - ~~The job is only using allowed resources (eg. whitelisted images)~~
+        - ~~The job is not malicious~~
+    - ~~The auditors will publish an event with the result of the audit~~
+    - ~~Nodes are free to ignore the audit results or decide which auditor to interrogate and trust~~
 - [ ] Implement monetization on top of the new protocol
     - Might be part of the audit process or something separate
     - Might be built around NIP-90 payment-required	feedback
