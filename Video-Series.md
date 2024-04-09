@@ -86,3 +86,4 @@
 86. [MVP Launch](https://twitter.com/OpenAgentsInc/status/1768668266203902214)
 87. [Meta-Agent's First Upgrade](https://twitter.com/OpenAgentsInc/status/1770549462219329656)
 88. [Nostr KV Storage Plugin](https://twitter.com/OpenAgentsInc/status/1771282518630699184)
+89. [Goodbye ChatGPT](https://twitter.com/OpenAgentsInc/status/1777496991099998302)
