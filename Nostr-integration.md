@@ -1,4 +1,77 @@
-* draft
+*draft : proposal / review needed
+
+![image](https://github.com/OpenAgentsInc/openagents/assets/4943530/11c90152-77f4-4657-a8fa-24f5182f9853)
+
+Top-down design where the upper layer needs to know only how to operate with the layer immediately below.
+
+# OpenAgents Interface
+
+The OpenAgents interface is the user interface that provides a webui to talk with agents
+
+# Agents
+Generic/specialized LLM or traditional software that can use tools by constructing their triggering events and waiting for responses
+![image](https://github.com/OpenAgentsInc/openagents/assets/4943530/af708b6f-dbbe-491b-89f0-4211e8a15ce9)
+
+# Nostr / Event Templates
+Parameterized templates to execute tools on the execution layer. 
+- The agent will pick a template and generate an event by replacing the parameters with user inputs or other data.
+- The event will be signed and submitted to nostr
+- The execution layer will execute the event and return a response
+
+Note: The agent doesn't need to understand the details of the events or whether it uses plugins, standalone nodes or anything in between. The agent only needs to know that triggering an event with a certain template will produce the desired outcome.
+
+# Plugins
+Extism plugins are a practical way to extend agents functionalities without building additional nodes on the execution layer. They will be executed by a specialized openagents/extism-runtime node. An  openagents/extism-runtime node can run multiple plugins in parallel.
+
+# Execution Layer
+
+The execution layer is explained by borrowing some terminology from bitcoin mining. It can be seen as a collection of interconnected **pools** operating on nostr (immagine bitcoin mining but with nostr that acts as both the blockchain and the mempool). 
+
+![image](https://github.com/OpenAgentsInc/openagents/assets/4943530/4c015779-b948-43bc-b145-e0da06538528)
+
+- Everyone can self-host a pool
+- Pool selection can be enforced in the event template
+- Pools are interconnected via Nostr NIP-90 events
+- Miners(aka workers/nodes) are connected to Pools and listen for compatible jobs to execute
+- Pools can have their own policy to accept new miners 
+- Pools have a nostr key pair
+- Miners submit results and info on the jobs they execute through the pool to nostr
+- The user can audit and obtain all the logs and results of every step by looking for events on nostr
+
+
+## Miner vs Miner Managers
+![image](https://github.com/OpenAgentsInc/openagents/assets/4943530/73237ce9-ebb7-42cc-8184-379611adb961)
+
+A miner is a software that listen on nostr for specific job requests that it can handle. 
+All jobs executed by a node must be isolated by the runtime environment.
+ 
+A miner manager is a special type of node that listen for multiple job requests and spawn the required nodes to handle them. Every job is executed in an isolated container that lives only for the duration of the job. The miner manager is responsible for managing the nodes and the resources they use. The miner manager must ensure a proper isolation for the containers, since they can run untrusted code (see. gVisor for a possible solution).
+
+## Sub Job Request
+As part of the execution of a job request, a miner can request another miner to perform some work. 
+This is identical to the way the user asks for a job: the miner will post a job request to nostr and wait for the response.
+For convenience pool provides an rpc call for this purpose, the miner can use that and avoid having  to deal with implementing custom nostr logic on its own.
+
+![image](https://github.com/OpenAgentsInc/openagents/assets/4943530/9af25555-005b-44e5-b49a-895e23332cd8)
+
+
+# Event Templates discovery
+Event templates are discovered using NIP-89.
+It is up to the miner to announce the event templates it supports and their expected outcome. 
+
+![image](https://github.com/OpenAgentsInc/openagents/assets/4943530/e27725a4-a98f-41ea-922b-a5e6fe4aa675)
+
+Templates get reannounced periodically, if a template is not reannounced after several minutes (10?) it is considered expired and evicted from the pool.
+
+## Special case: extism-runtime plugin announces
+The extism runtime is a special case, as it will announce a template for each plugin available in the connected XTP registry.
+Different extism runtime nodes can be connected to different XTP registries and provide a different set of plugins.
+
+On an higher level, these templates will just look like any other template, so the agent won't have to deal with custom logic to handle them.
+
+![image](https://github.com/OpenAgentsInc/openagents/assets/4943530/9b7c3f1c-b393-44ef-abec-03f4a4d6ecd2)
+
+
 
 ## Roadmap
 
@@ -38,57 +111,6 @@
     - Some Jobs might have sensitive inputs and outputs. There should be a way to specify optional encryption to make the data readable only to certain trusted nodes and not to everyone connected to the nostr relays.
     - NIP-90 supports encryption
     - Ideally it should encrypt the job for a group of several nodes (eg. all nodes owned by a trusted party) to keep the protocol flexible
-
-## Overview
-![image](https://github.com/OpenAgentsInc/openagents/assets/4943530/4cc36c7b-b86f-4feb-8678-85a434e6d37b)
-
-- All communication between nodes happens through nostr
-- Nodes and developers are identified by their nostr pub key
-   - Nodes owned by the same entity can share the keys (?)
-- Whitelists (as part of the Auditor implementation?) are used to control permissions. Eg. a node pub key could be whitelisted to execute and submit jobs, a developer pub key could be whitelisted to register an action. The way these whitelists are built is beyond the design and up to discussion. Initially they might be comprised of pub keys controlled by OpenAgents apis and eventually they could be extended to selected partners.
-- Every node should run on its own docker container that provides all the capabilities needed, including nostr access
-- Nodes can delegate tasks to other nodes, extending the chain of execution. Nodes will actively listen for a 'Job Feedback' signal from the subsequent node. Subsequently, upon receiving this feedback, nodes are required to propagate the response retroactively by triggering a 'Job Feedback' event of their own and optionally a replacement 'Job Result' event. This process will continue until the original requester is reached. See [ Execution flow](#execution-flow) for more details.
-
-
-
-## Nodes vs Node Managers
-![image](https://github.com/OpenAgentsInc/openagents/assets/4943530/73237ce9-ebb7-42cc-8184-379611adb961)
-
-A node is a software that listens on nostr for specific job requests that it can handle and execute them. All jobs executed by a node must be isolated by the runtime environment.
- 
-A node manager is a special type of node that listen for multiple job requests and spawn the required nodes to handle them. Every job is executed in an isolated container that lives only for the duration of the job. The node manager is responsible for managing the nodes and the resources they use. The node manager must ensure a proper isolation for the containers, since they can run untrusted code (see. gVisor for a possible solution).
-
-
-## Implicit Agents
-![image](https://github.com/OpenAgentsInc/openagents/assets/4943530/fa346ca3-8ac5-47e0-a565-5681c3eab03b)
-The agents in this design are an abstract concept, they are not defined in code but rather they are the result of the path the request will take. 
-The agent developer can create and register a trigger event template at OpenAgents that will trigger a job request of a predefined kind with a predefined set of arguments, some of which might be dynamically inferred from the user input.
-The node that will handle the aforementioned job request will be the first node of the chain, from there the node will be able to extend the chain by publishing additional job requests as children of the original job request or return a result to the previous node of the chain (the user if it's the first node) using a combination of nip-90 Job Result and Job Feedback events.
-
-
-## Example Interaction Flow
-![image](https://github.com/OpenAgentsInc/openagents/assets/4943530/42c22f9a-e504-46ab-afb6-41963e670ea1)
-
-### As an extism agent developer
-1. Decide which task you want to tackle
-2. Create an extism plugin that handles the execution flow for the `openagents/extism-runtime` image  
-    - The main extism plugin can
-        - perform some work on the input
-        - delegate sub-tasks to other nodes
-        - use one or more plugins specified as dependencies
-        - return the result
-3. Create a trigger event template for an `openagents/extism-runtime` job using the execution flow plugin and dependencies
-4. Register an action at OpenAgents that will trigger the event
-
-### As an agent no-code designer
-1. You decide which task you want to tackle
-2. You lookup the list of public nodes
-3. You craft an trigger event template that will send a job for the node you need 
-4. You register an action at OpenAgents that will trigger the event
-
-### Other interactions
-TBD but should be similar to `extism agent developer` with  the additional requirement of registering the image at the Auditor if a custom image is needed.
-
 
 ## Execution flow
 See [NIP90-5003-draft.md](https://github.com/OpenAgentsInc/nostr-poc/blob/master/NIP90-5003-draft.md)
