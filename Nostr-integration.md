@@ -81,6 +81,7 @@ On an higher level, these templates will just look like any other template, so t
     - grpc services exposing basic tools needed for an OpenAgents node (eg. nostr connector)
 - [x] `openagents/extism-runtime` image
     - A docker image based on `openagents/runtime` that runs jobs defined as a main extism plugin and a list of dependencies
+- [ ] NIP-89 Job templates discovery
 - [ ] Finalize first version of OpenAgents node-to-node protocol
 - [ ] Define a way for a node to be registered at OpenAgents and act as an entry node for a certain task
     - Semantic Route?
