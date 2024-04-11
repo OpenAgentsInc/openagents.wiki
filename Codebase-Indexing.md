@@ -1,0 +1,1 @@
+To allow user & agent interaction with GitHub repos, we need to index them.
