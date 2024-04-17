@@ -22,7 +22,7 @@ Agent `HasMany` Files
 
 Files are converted to vector embeddings and added to the agent's knowledge base enabling RAG
 
-Stretch goal: User can also add Links to an Agent's knowledge base
+Stretch goal: User can also add Links to an Agent's knowledge base. Links are converted to Markdown and vectorized similar to files
 
 Agents will be listed for discovery on the OpenAgents Store along with usage stats to determine revenue share
 
