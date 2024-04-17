@@ -26,6 +26,11 @@ Stretch goal: User can also add Links to an Agent's knowledge base. Links are co
 
 Agents will be listed for discovery on the OpenAgents Store along with usage stats to determine revenue share
 
+### Pages needed
+
+- Create Agent
+- ____
+
 ## Agent Builder Phase 2
 
 Here we add support for Run, Node, Flow, Plugin via a drag-and-drop editor.
