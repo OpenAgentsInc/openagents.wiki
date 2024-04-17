@@ -30,7 +30,7 @@ Stretch goal #2: In addition to be being available in our UI, Agents can be inte
 
 What the agent does behind the scenes is managed by a set of plugins/nodes operating in series to return an output given an initial input.
 
-The necessary plugins/nodes and implementations that are currently under development are:
+The necessary plugins/nodes and implementation, currently under development, are:
 
 * fetch plugin
 * vector plugin
