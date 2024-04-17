@@ -34,7 +34,7 @@ We will need a marketplace for service providers and also a way to announce serv
 
 ## Intermediate (phase 1.5)
 
-An intermediate implementation that is easy to implement and incremental compared to phase 2, would be to interpret the individual Agents that can be created from the UI of phase 1 as "steps", modifying the creation page as follows.
+An intermediate implementation that is easy to implement and incremental compared to phase 2, would be to interpret the individual Agents that can be created from the UI of [phase 1](https://github.com/OpenAgentsInc/openagents/wiki/Agent-Builder-MVP-Spec) as "steps", modifying the creation page as follows.
 
 This would allow individual agents, trained by separate knowledge sources, to operate in sequence and return an output optimized from the point of view of input entropy.
 
