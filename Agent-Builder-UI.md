@@ -12,7 +12,7 @@ Each event calls a node.
 
 Nodes can be (extism [plugin](https://github.com/OpenAgentsInc/openagents/wiki/Plugins)), or also prompts for the AI ​​model. AI models can run on extism plugins or can be standalone nodes.
 
-The nodes run on Nostr and are always listening for a request (job).
+The nodes run on [nostr](https://github.com/OpenAgentsInc/openagents/wiki/Nostr-integration) and are always listening for a request (job).
 
 The agent workflow is complete once all steps have been completed and final output is returned.
 
