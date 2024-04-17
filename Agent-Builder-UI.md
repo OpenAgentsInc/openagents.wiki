@@ -1,4 +1,4 @@
-### What we propose to build
+## What we propose to build
 
 An agent works like an algorithm divided into steps.
 
@@ -18,7 +18,7 @@ The agent workflow is complete once all steps have been completed and final outp
 
 ![AO Plugin Workflow (2)](https://github.com/OpenAgentsInc/openagents/assets/93095163/4c6db7d9-378b-4694-b0e6-02c042d91b40)
 
-### How we use Nostr
+## How we use Nostr
 
 A step (node) sends a job request. The job request returns an ID, which is intercepted by the next step which, before triggering, will wait in the order:
 
