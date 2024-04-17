@@ -30,6 +30,18 @@ Users authenticate themselves with the service provider. The service provider re
 
 We will need a marketplace for service providers and also a way to announce service providers, with their privacy policies etc...
 
+## Intermediate (phase 1.5)
+
+An intermediate implementation that is easy to implement and incremental compared to phase 2, would be to interpret the individual Agents that can be created from the UI of phase 1 as "steps", modifying the creation page as follows.
+
+This would allow individual agents, trained by separate knowledge sources, to operate in sequence and return an output optimized from the point of view of input entropy.
+
+### Pages needed for an eventual phase 1.5
+
+- Create Agent
+
+![Screenshot 2024-04-17 alle 20 10 56](https://github.com/OpenAgentsInc/openagents/assets/93095163/6d3cf49d-a19c-409f-b809-f1291240171c)
+
 # Roadmap (Team review needed)
 
 1) Develop the UI.
