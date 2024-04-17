@@ -28,6 +28,15 @@ Agents will be listed for discovery on the OpenAgents Store along with usage sta
 
 Stretch goal #2: In addition to be being available in our UI, Agents can be interacted with via API
 
+What the agent does behind the scenes is managed by a set of plugins/nodes operating in series to return an output given an initial input.
+
+The necessary plugins/nodes and implementations that are currently under development are:
+
+* fetch plugin
+* vector plugin
+* search plugin
+* semantic routes (so that the user can use the agent via OA chat UI)
+
 ### Pages needed
 
 - Create Agent
