@@ -8,7 +8,7 @@ The agent starts from the first step and moves to the next one as soon as the pr
 
 Each step sends an event to Nostr.
 
-Each event can call a node (extism plugin). The steps can also be prompts for the AI ​​model. AI models can run on extism plugins or can be standalone nodes.
+Each event can call a node (extism [plugin](https://github.com/OpenAgentsInc/openagents/wiki/Plugins)). The steps can also be prompts for the AI ​​model. AI models can run on extism plugins or can be standalone nodes.
 
 The nodes run on Nostr and are always listening for a request (job).
 
