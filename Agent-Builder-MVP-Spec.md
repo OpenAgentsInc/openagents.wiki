@@ -22,6 +22,10 @@ Agent `HasMany` Files
 
 Files are converted to vector embeddings and added to the agent's knowledge base enabling RAG
 
+Stretch goal: User can also add Links to an Agent's knowledge base
+
+Agents will be listed for discovery on the OpenAgents Store along with usage stats to determine revenue share
+
 ### Agent Builder Phase 2
 
-Here we add support for Run, Node, Flow, Plugin in a drag-and-drop editor.
+Here we add support for Run, Node, Flow, Plugin via a drag-and-drop editor.
