@@ -34,16 +34,6 @@ Stretch goal #2: In addition to be being available in our UI, Agents can be inte
 
 ![vid45](https://github.com/OpenAgentsInc/openagents/assets/93095163/248dcf2b-0baa-41a4-96f0-3c10242e89c7)
 
-An intermediate implementation that is easy to implement and incremental compared to phase 2, would be to interpret the individual Agents that can be created from the UI of phase 1 as "steps", modifying the creation page as follows.
-
-This would allow individual agents, trained by separate knowledge sources, to operate in sequence and return an output optimized from the point of view of input entropy.
-
-### Pages needed for an eventual phase 1.5
-
-- Create Agent
-
-![Screenshot 2024-04-17 alle 20 10 56](https://github.com/OpenAgentsInc/openagents/assets/93095163/6d3cf49d-a19c-409f-b809-f1291240171c)
-
 ## Agent Builder Phase 2
 
 Here we add support for Run, Node, Flow, Plugin via a drag-and-drop editor.
