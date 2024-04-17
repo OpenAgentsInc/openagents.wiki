@@ -1,14 +1,18 @@
+## Current release
+
 Our 2024-04-08 chat UI release focuses on three data models - User, Thread, Message - with the user able to select a different `model` per message.
+
+## Upcoming releases
 
 We have two upcoming releases:
 * End of April - Agent Builder Phase 1
 * End of Q2 - Agent Builder Phase 2
 
-## Agent Builder Phase 1
+### Agent Builder Phase 1
 
 Here we add support for Agent and File.
 
 
-## Agent Builder Phase 2
+### Agent Builder Phase 2
 
 Here we add support for Run, Node, Flow, Plugin in a drag-and-drop editor.
