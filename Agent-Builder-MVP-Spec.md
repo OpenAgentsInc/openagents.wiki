@@ -12,6 +12,15 @@ We have two upcoming releases:
 
 Here we add support for Agent and File.
 
+Agents can be created with:
+- name
+- description
+- instructions 
+- welcome_message
+
+Agent `HasMany` Files
+
+Files are converted to vector embeddings and added to the agent's knowledge base enabling RAG
 
 ### Agent Builder Phase 2
 
