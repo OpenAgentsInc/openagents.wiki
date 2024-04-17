@@ -15,7 +15,7 @@ Each plugin created, approved and included in the OpenAgent plugin registry will
 
 The creation of the plugins can take place locally or via the IDE integrated into the OpenAgents platform (?).
 
-The plugins will be available on the "Plugin Register" page, and selectable in the "add new plugin" section, in the Agent Builder UI.
+The plugins will be available on the "Plugin Register" page, and selectable in the "add new plugin" section, in the [Agent Builder UI](https://github.com/OpenAgentsInc/openagents/wiki/Agent-Builder-UI).
 
 ![image](https://github.com/OpenAgentsInc/openagents/assets/93095163/f0d5174e-e5db-4985-90a7-5373d8942a0d)
 
