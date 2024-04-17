@@ -64,6 +64,10 @@ The nodes run on Nostr and are always listening for a request (job).
 
 The agent workflow is complete once all steps have been completed and final output is returned.
 
+### Pages needed
+
+![AO Plugin Workflow (2)](https://github.com/OpenAgentsInc/openagents/assets/93095163/4c6db7d9-378b-4694-b0e6-02c042d91b40)
+
 ### How we use Nostr
 
 A step (node) sends a job request. The job request returns an ID, which is intercepted by the next step which, before triggering, will wait in the order:
