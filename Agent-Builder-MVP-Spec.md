@@ -10,7 +10,7 @@ We have two upcoming releases:
 
 ## Agent Builder Phase 1
 
-Here we add support for Agent and File.
+Here we add support for Agent and File, enabling our own version of the "GPT Builder" / "GPT Store" functionality
 
 Agents can be created with:
 - name
