@@ -26,6 +26,8 @@ Stretch goal: User can also add Links to an Agent's knowledge base. Links are co
 
 Agents will be listed for discovery on the OpenAgents Store along with usage stats to determine revenue share
 
+Stretch goal #2: In addition to be being available in our UI, Agents can be interacted with via API
+
 ### Pages needed
 
 - Create Agent
