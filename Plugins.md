@@ -17,7 +17,9 @@ The creation of the plugins can take place locally or via the IDE integrated int
 
 The plugins will be available on the "Plugin Register" page, and selectable in the "add new plugin" section, in the [Agent Builder UI](https://github.com/OpenAgentsInc/openagents/wiki/Agent-Builder-UI).
 
+Each plugin will be complete with name, description, link to the source code, and author.
+
 ![image](https://github.com/OpenAgentsInc/openagents/assets/93095163/f0d5174e-e5db-4985-90a7-5373d8942a0d)
 
 
-Each plugin will be complete with name, description, link to the source code, and author.
+
