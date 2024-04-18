@@ -44,7 +44,7 @@ The necessary plugins/nodes and implementation, currently under development, are
 <img width="553" alt="Screenshot 2024-04-18 alle 17 44 37" src="https://github.com/OpenAgentsInc/openagents/assets/93095163/3c480e94-7faa-459a-8b4f-655ac8a863f8">
 
 
-#Agent Builder MVP Roadmap
+# Agent Builder MVP Roadmap
 
 ## Front-end
 
