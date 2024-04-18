@@ -1,5 +1,5 @@
 
-Extism is a cross-language framework for building with WebAssembly.
+[Extism](https://extism.org/) is a cross-language framework for building with WebAssembly.
 
 OpenAgents uses Extism plugins to enhance the capabilities of the AI models available in the chat UI and add new features.
 
