@@ -43,6 +43,12 @@ The necessary plugins/nodes and implementation, currently under development, are
 
 ![vid45](https://github.com/OpenAgentsInc/openagents/assets/93095163/248dcf2b-0baa-41a4-96f0-3c10242e89c7)
 
+### Payments
+
+In Phase 1 we'll begin implementing the [Flow of Funds plan](https://github.com/OpenAgentsInc/openagents/wiki/Flow-of-Funds).
+
+Agent runs will require Agent Credit that can be purchased with Bitcoin/Lightning or credit card via Stripe.
+
 ## Agent Builder Phase 2
 
 Here we add support for Run, Node, Flow, Plugin via a drag-and-drop editor.
