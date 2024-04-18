@@ -51,6 +51,8 @@ Agent runs will require Agent Credit that can be purchased with Bitcoin/Lightnin
 
 Spent agent credit will be split into rev-share like mentioned in the Flow of Funds doc.
 
+Pricing will be an upcharge on top of the underlying compute, with a fixed multiplier like 2x.
+
 ## Agent Builder Phase 2
 
 Here we add support for Run, Node, Flow, Plugin via a drag-and-drop editor.
