@@ -88,3 +88,5 @@ Stretch goal: Plugins will have their own fee set on top of compute. Alternately
 
 Here we add support for Run, Node, Flow, Plugin via a drag-and-drop editor.
 
+Detailed explanation of Agent Builder phase 2 [here](https://github.com/OpenAgentsInc/openagents/wiki/Agent-Builder-UI).
+
