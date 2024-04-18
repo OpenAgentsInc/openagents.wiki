@@ -22,7 +22,7 @@ Parameterized templates to execute tools on the execution layer.
 Note: The agent doesn't need to understand the details of the events or whether it uses plugins, standalone nodes or anything in between. The agent only needs to know that triggering an event with a certain template will produce the desired outcome.
 
 # Plugins
-Extism plugins are a practical way to extend agents functionalities without building additional nodes on the execution layer. They will be executed by a specialized openagents/extism-runtime node. An  openagents/extism-runtime node can run multiple plugins in parallel.
+Extism [plugins](https://github.com/OpenAgentsInc/openagents/wiki/Plugins) are a practical way to extend agents functionalities without building additional nodes on the execution layer. They will be executed by a specialized openagents/extism-runtime node. An  openagents/extism-runtime node can run multiple plugins in parallel.
 
 # Execution Layer
 
