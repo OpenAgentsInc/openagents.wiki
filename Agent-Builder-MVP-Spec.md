@@ -53,6 +53,8 @@ Spent agent credit will be split into rev-share like mentioned in the Flow of Fu
 
 Pricing will be an upcharge on top of the underlying compute, with a fixed multiplier like 2x.
 
+Stretch goal: Plugins will have their own fee set on top of compute. Alternately we push this to phase 2.
+
 ## Agent Builder Phase 2
 
 Here we add support for Run, Node, Flow, Plugin via a drag-and-drop editor.
