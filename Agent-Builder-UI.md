@@ -22,7 +22,7 @@ The agent workflow is complete once all steps have been completed and final outp
 
 ## How we use Nostr
 
-Detailed presentation of the nostr plan [here](https://github.com/OpenAgentsInc/openagents/wiki/Nostr-integration).
+Detailed presentation of the nostr integration [here](https://github.com/OpenAgentsInc/openagents/wiki/Nostr-integration).
 
 A step (node) sends a job request. The job request returns an ID, which is intercepted by the next step which, before triggering, will wait in the order:
 
