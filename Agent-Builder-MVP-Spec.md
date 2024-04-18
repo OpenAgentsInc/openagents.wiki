@@ -43,6 +43,34 @@ The necessary plugins/nodes and implementation, currently under development, are
 
 ![vid45](https://github.com/OpenAgentsInc/openagents/assets/93095163/248dcf2b-0baa-41a4-96f0-3c10242e89c7)
 
+#Agent Builder MVP Roadmap
+
+##Front-end
+
+[UI](https://openagentsinc.slack.com/files/U06RY8UJG4C/F06UQP9DBPY/vid45.png?origin_team=T06Q5FN09HS) (controller+view - testing currently)
+
+##Back-end
+
+* Fix gRPC issue
+* Needed plugins for the RAG Agent (Search, vectorize, Fetch)
+* Add semantic routes so that the agent can be used via the chat UI
+
+##Requirements
+
+###Requirement 1
+
+* Get the user submitted document into a text format (likely markdown but plain text is also ok): this means:
+* defining supported formats : plaintext, pdf, url to html pages, ...?
+* write something to get the document to a text file (eg. url scraper, pdf parser etc) it doesn't matter how, as long as we get the text format out
+
+###Requirement 2
+
+* Figure a way to get an LLM to answer with a "fully qualified question" given a prompt and a conversation history between user and assistant
+
+###Requirement 3
+
+Figure out how to pass large data on the events
+
 ### Payments
 
 In Phase 1 we'll begin implementing the [Flow of Funds plan](https://github.com/OpenAgentsInc/openagents/wiki/Flow-of-Funds).
