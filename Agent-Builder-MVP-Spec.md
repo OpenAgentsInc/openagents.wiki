@@ -41,13 +41,14 @@ The necessary plugins/nodes and implementation, currently under development, are
 
 - Create Agent
 
-![vid45](https://github.com/OpenAgentsInc/openagents/assets/93095163/248dcf2b-0baa-41a4-96f0-3c10242e89c7)
+<img width="553" alt="Screenshot 2024-04-18 alle 17 44 37" src="https://github.com/OpenAgentsInc/openagents/assets/93095163/3c480e94-7faa-459a-8b4f-655ac8a863f8">
+
 
 #Agent Builder MVP Roadmap
 
 ##Front-end
 
-[UI](https://openagentsinc.slack.com/files/U06RY8UJG4C/F06UQP9DBPY/vid45.png?origin_team=T06Q5FN09HS) (controller+view - testing currently)
+ (controller+view - testing currently)
 
 ##Back-end
 
