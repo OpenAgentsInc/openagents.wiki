@@ -82,7 +82,7 @@ Use this [function](https://github.com/OpenAgentsInc/openagents/pull/304/commits
 * `$k` is how many chunks to return
 * `$max_tokens` is numbers of tokens for text chunk
 * `$overlap` is overlap between chunks
-* `$[encrypt](https://github.com/riccardobl/openagents/commit/376ac48205c27fecc1a48ef82d2b886c8c17d7e6)`For encrypt for a specific provider, so it can see it’s content
+* `$encryptFor`encrypts for a specific provider, so it can see it’s content
 
 ## Example (max token & overlap):
 
