@@ -74,34 +74,34 @@ Figure out how to pass large data on the events
 
 # Laravel - gRPC Connection
 
-Use this [function](https://github.com/OpenAgentsInc/openagents/pull/304/commits/81fad37e315fa9541260afc57cce1c4b3ed84748) and you will get the request for RAG: requestContext($poolAddress, $query, $documents = [], $k = 1, $max_tokens = 512, $overlap = 128,$encryptFor=null)
+Use this [function](https://github.com/OpenAgentsInc/openagents/pull/304/commits/81fad37e315fa9541260afc57cce1c4b3ed84748) and you will get the request for RAG: `requestContext($poolAddress, $query, $documents = [], $k = 1, $max_tokens = 512, $overlap = 128,$encryptFor=null)`
 
-* $poolAddress is the host
-* $query is the LLM generated rag query from the user input + chat history
-* $documents are the knowledge files (array of URLs)
-* $k is how many chunks to return
-* $max_tokens is numbers of tokens for text chunk
-* $overlap is overlap between chunks
-* $[encrypt](https://github.com/riccardobl/openagents/commit/376ac48205c27fecc1a48ef82d2b886c8c17d7e6)For encrypt for a specific provider, so it can see it’s content
+* `$poolAddress` is the host
+* `$query` is the LLM generated rag query from the user input + chat history
+* `$documents` are the knowledge files (array of URLs)
+* `$k` is how many chunks to return
+* `$max_tokens` is numbers of tokens for text chunk
+* `$overlap` is overlap between chunks
+* `$[encrypt](https://github.com/riccardobl/openagents/commit/376ac48205c27fecc1a48ef82d2b886c8c17d7e6)`For encrypt for a specific provider, so it can see it’s content
 
 ## Example (max token & overlap):
 
 ### Params
 
-* $max-token = 2 
-* $overlap = 1
+* `$max-token = 2 `
+* `$overlap = 1`
 
 ### Res:
 
 “The quick brown fox ” becomes “The quick” “quick brown”  “brown fox”
 
-* $k =1  -> “The quick”
-* $k = 2 -> “The quick” “quick brown”
-* $encryptFor = null -> https://github.com/riccardobl/openagents/commit/376ac48205c27fecc1a48ef82d2b886c8c17d7e6
+* `$k =1 ` -> “The quick”
+* `$k = 2` -> “The quick” “quick brown”
+* `$encryptFor = null` -> https://github.com/riccardobl/openagents/commit/376ac48205c27fecc1a48ef82d2b886c8c17d7e6
 
 ### Webhook path
 
-/webhook/nostr (modificato)
+`/webhook/nostr` 
 
 ### Payments
 
