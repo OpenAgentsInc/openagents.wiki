@@ -74,7 +74,9 @@ Figure out how to pass large data on the events
 
 # Laravel - gRPC Connection
 
-Use this [function](https://github.com/OpenAgentsInc/openagents/pull/304/commits/81fad37e315fa9541260afc57cce1c4b3ed84748) and you will get the request for RAG: `requestContext($poolAddress, $query, $documents = [], $k = 1, $max_tokens = 512, $overlap = 128,$encryptFor=null)`
+OpenAgents gRPC Client doc [here](https://openagentsinc.github.io/openagents-grpc-proto/__default.html#service-PoolConnector).
+
+Use this [function](https://github.com/OpenAgentsInc/openagents/pull/304/commits/81fad37e315fa9541260afc57cce1c4b3ed84748) and you will get the request for RAG: `requestContext($poolAddress, $query, $documents = [], $k = 1, $max_tokens = 512, $overlap = 128,$encryptFor=null)`.
 
 * `$poolAddress` is the host
 * `$query` is the LLM generated rag query from the user input + chat history
