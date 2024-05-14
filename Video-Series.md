@@ -89,3 +89,4 @@
 89. [Goodbye ChatGPT](https://twitter.com/OpenAgentsInc/status/1777496991099998302)
 90. [Agent Builder](https://twitter.com/OpenAgentsInc/status/1786675616437190707)
 91. [Reviewing the GPT-4o Launch](https://twitter.com/OpenAgentsInc/status/1790132358219194567)
+92. [Introducing the Agent Store](https://twitter.com/OpenAgentsInc/status/1790500162491523138)
