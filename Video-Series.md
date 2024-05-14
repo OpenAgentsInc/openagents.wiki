@@ -88,3 +88,4 @@
 88. [Nostr KV Storage Plugin](https://twitter.com/OpenAgentsInc/status/1771282518630699184)
 89. [Goodbye ChatGPT](https://twitter.com/OpenAgentsInc/status/1777496991099998302)
 90. [Agent Builder](https://twitter.com/OpenAgentsInc/status/1786675616437190707)
+91. [Reviewing the GPT-4o Launch](https://twitter.com/OpenAgentsInc/status/1790132358219194567)
