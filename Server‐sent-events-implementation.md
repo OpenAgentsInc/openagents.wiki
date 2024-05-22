@@ -1,10 +1,18 @@
 Users of OpenAgents.com receive streaming notifications from the server via server-sent events.
 
-The streaming will be managed by one component included in a persistent layout:
+The streaming will be managed by one component included in a persistent layout.
+
+Child components can register to receive specific events.
 
 ```
-<div hx-ext="sse" sse-connect="/stream">
-    <div sse-swap="event1"></div>
-    <div sse-swap="event2"></div>
-</div>
+            <div hx-ext="sse" sse-connect="/stream">
+                <p>Demo Event 1:</p>
+                <div sse-swap="event1"></div>
+
+                <p>Demo Event 2:</p>
+                <div sse-swap="event2"></div>
+
+                <p>Messages Catch-all:</p>
+                <div sse-swap="message"></div>
+            </div>
 ```
