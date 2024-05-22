@@ -4,7 +4,7 @@ The streaming will be managed by one component included in a persistent layout.
 
 Child components can register to receive specific events.
 
-```
+```html
 <div hx-ext="sse" sse-connect="/stream">
   <p>Demo Event 1:</p>
   <div sse-swap="event1"></div>
