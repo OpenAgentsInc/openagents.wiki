@@ -21,4 +21,4 @@ The `/stream` endpoint is handled by the ChatController:
 
 `Route::get('/stream', [ChatController::class, 'sseStream']);`
 
-
+The `sseStream` method begins by setting up the stream with the headers and keep-alive:
