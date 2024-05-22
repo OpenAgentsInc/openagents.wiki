@@ -16,3 +16,9 @@ Child components can register to receive specific events.
   <div sse-swap="message"></div>
 </div>
 ```
+
+The `/stream` endpoint is handled by the ChatController:
+
+`Route::get('/stream', [ChatController::class, 'sseStream']);`
+
+
