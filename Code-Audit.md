@@ -9,6 +9,8 @@ Here we begin auditing our main codebase.
 
 # Background
 
+Our main repo [OpenAgentsInc/openagents](https://github.com/OpenAgentsInc/openagents) is a Laravel web application served at openagents.com.
+
 ## Protocol communication
 
 We use gRPC to streamline communication between services within our network of self-describing nodes. By efficiently sending job requests to the Nostr network, gRPC enables us to handle tasks asynchronously and maintain a responsive, scalable architecture.
