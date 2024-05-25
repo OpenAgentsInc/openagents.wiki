@@ -13,7 +13,7 @@ Note:
 - Job Request : a request to the network to perform a specific task
 - warm-up Job Request: a special job request that is fired just to get the network to generate or refresh cache
 
-## Flow
+### Flow
 - The user asks something to an agent
 - We take the user question and we use an LLM to generate a better question
 - We call [PoolUtils](https://github.com/OpenAgentsInc/openagents/blob/main/app/Utils/PoolUtils.php)::sendRAGJob() with this question
