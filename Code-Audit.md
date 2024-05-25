@@ -1,5 +1,7 @@
 Here we audit our Laravel codebase and provide background info.
 
+In rough order of priority
+
 # Known issues
 - Our Livewire [Chat.php component](https://github.com/OpenAgentsInc/openagents/blob/main/app/Livewire/Chat.php) has way too much logic in it. It is difficult to reason about and has little test coverage.
 - We load the Agent Store summary in the empty Chat screen, including multiple heavy database calls that should be cached or lazy loaded.
