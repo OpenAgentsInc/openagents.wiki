@@ -1,8 +1,7 @@
 Here we audit our Laravel codebase and provide background info.
 
-In rough order of priority
-
 # Known issues
+In rough order of priority
 - Our Livewire [Chat.php component](https://github.com/OpenAgentsInc/openagents/blob/main/app/Livewire/Chat.php) has way too much logic in it. It is difficult to reason about and has little test coverage.
 - We load the Agent Store summary in the empty Chat screen, including multiple heavy database calls that should be cached or lazy loaded.
 - We have complex & inconsistent handling of selectedModel/selectedAgent across Chat.php, ModelDropdown.php, ModelSelector.php, SelectedModelOrAgentTrait.php. Multiple components and classes across the app need to access the currently selected model or agent and it is difficult to identify the source of truth.
