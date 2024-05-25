@@ -41,7 +41,7 @@ Upcoming functionality:
 - `Message` - Chat messages belonging to threads
 - `NostrAccount` - Belongs to a User with Nostr-specific metadata
 - `NostrJob` - A job from Nostr associated with an Agent
-- `Payment` - Previous implementation of prism; obsolete
+- `Payment` - Older/obsolete implementation of prism; replace with updated version?
 - `PrismMultiPayment` - Multi-party Lightning payment via the Prism API
 - `PrismSinglePayment` - One of the payments comprising PrismMultiPayment
 - `SocialAccount` - Belongs to a User with social-specific metadata
