@@ -6,7 +6,7 @@ In rough order of priority
 - We load the Agent Store summary in the empty Chat screen, including multiple heavy database calls that should be cached or lazy loaded.
 - We have complex & inconsistent handling of selectedModel/selectedAgent across Chat.php, ModelDropdown.php, ModelSelector.php, SelectedModelOrAgentTrait.php. Multiple components and classes across the app need to access the currently selected model or agent and it is difficult to identify the source of truth.
 - Inconsistent logging: We use a mix of the Log facade, a LocalLogger that writes simple logs to database, and OpenObserve which is also used by our protocol nodes. All are instantiated separately each invocation and should be consolidated (IoC?)
-- Our code connects to a grpc service we call "Pool" that acts as a gateway for the nostr network, but several classes and variables related to this where erroneously prefixed with Nostr- instead of Pool- this is inconsistent and an oversimplification, they should be renamed. eg. NostrService -> PoolService
+- Our code connects to a gRPC service we call "Pool" that acts as a gateway for the nostr network, but several classes and variables related to this where erroneously prefixed with Nostr- instead of Pool- this is inconsistent and an oversimplification, they should be renamed. eg. NostrService -> PoolService
 
 # Background
 
@@ -24,7 +24,7 @@ Our app uses gRPC to communicate to one or more external services described [her
 We use our pool for retrieval augmented generation.
 
 ### Definitions
-- Pool: This is a grpc service that acts as a gateway for the nostr network and provides some utilities.
+- Pool: This is a gRPC service that acts as a gateway for the nostr network and provides some utilities.
 - Job Request: A request to the network to perform a specific task.
 - Warm-up Job Request: A special job request that is fired just to get the network to generate or refresh cache.
 
@@ -32,7 +32,7 @@ We use our pool for retrieval augmented generation.
 1. The user asks something to an agent.
 2. We take the user question and use an LLM to generate a better question.
 3. We call [PoolUtils](https://github.com/OpenAgentsInc/openagents/blob/main/app/Utils/PoolUtils.php)::sendRAGJob() with this question.
-   - From there a GRPC request is made to the pool.
+   - From there a gRPC request is made to the pool.
    - This request will post a Job Request to the network and return it to the Laravel app.
    - We save a reference for the Job Request in the database. The flow is suspended at this point, since the rest happens asynchronously.
 4. At some point in time, the pool submits a JSON payload to the [webhook](https://github.com/OpenAgentsInc/openagents/blob/main/app/Http/Controllers/Webhook/PoolWebhookReceiver.php).
