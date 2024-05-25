@@ -33,20 +33,20 @@ Upcoming functionality:
   - More social network features
 
 ## Data models
-- Agent
-- AgentFile
-- AgentJob
-- Codebase
-- Log
-- Message
+- Agent - A user-created chat agent
+- AgentFile - A file uploaded to an agent
+- AgentJob - ?
+- Codebase - A codebase we're indexing (incomplete)
+- Log - A simple log used by LocalLogger
+- Message - Chat messages belonging to threads
 - NostrAccount
 - NostrJob
 - Payment
 - PrismMultiPayment
 - PrismSinglePayment
 - SocialAccount
-- Thread
-- User
+- Thread - A chat with an agent
+- User - Standard user model
 
 ## Protocol communication
 
