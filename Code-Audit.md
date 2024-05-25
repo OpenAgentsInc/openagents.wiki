@@ -7,6 +7,12 @@ Here we begin auditing our main codebase.
 - Inconsistent logging: We use a mix of the Log facade, a LocalLogger that writes simple logs to database, and OpenObserve which is also used by our protocol nodes. All are instantiated separately each invocation and should be consolidated (IoC?)
 - Our code connects to a grpc service we call "Pool" that acts as a gateway for the nostr network, but several classes and variables related to this where erroneously prefixed with Nostr- instead of Pool- this is inconsistent and an oversimplification, they should be renamed. eg. NostrService -> PoolService
 
+# Background
+
+## Protocol communication
+
+We use gRPC to streamline communication between services within our network of self-describing nodes. By efficiently sending job requests to the Nostr network, gRPC enables us to handle tasks asynchronously and maintain a responsive, scalable architecture.
+
 ## RAG Handshake
 Note:
 - pool : is a grpc service that acts as a gateway for the nostr network and provides some utilities
