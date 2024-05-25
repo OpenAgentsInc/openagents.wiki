@@ -20,7 +20,15 @@ Interactions with third-party AI APIs are managed via provider-specific `Gateway
 
 Recently added functionality (re Agent Store) focuses on creating & discovering user-built agents.
 
-Upcoming functionality (re Plugins UI) focuses on extending agents with custom plugins.
+Upcoming functionality:
+
+- May
+  - Pay-as-you-go revenue-sharing
+- June 
+  - Profiles & comments
+  - Agent plugins UI
+- Q3
+  - Agent nodes UI
 
 ## Protocol communication
 
