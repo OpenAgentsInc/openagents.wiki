@@ -60,7 +60,7 @@ Our app uses gRPC to communicate to one or more external services described [her
 
 ## RAG handshake
 
-We use our pool for retrieval augmented generation.
+We use our pool for retrieval augmented generation and soon advanced agent interactions.
 
 ### Definitions
 - Pool: This is a gRPC service that acts as a gateway for the nostr network and provides some utilities.
