@@ -14,11 +14,13 @@ Our main repo [OpenAgentsInc/openagents](https://github.com/OpenAgentsInc/openag
 
 ## Core functionality
 
-The core feature of OpenAgents is chat with top LLMs and community agents.
+The core feature of OpenAgents is chat with top LLMs and user-created agents.
 
 Interactions with third-party AI APIs are managed via provider-specific `Gateway`s in `app/AI`.
 
-New functionality focuses on building & discovering user-built agents.
+Recently added functionality (re Agent Store) focuses on creating & discovering user-built agents.
+
+Upcoming functionality (re Plugins UI) focuses on extending agents with custom plugins.
 
 ## Protocol communication
 
