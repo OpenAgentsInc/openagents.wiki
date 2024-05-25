@@ -17,7 +17,8 @@ Note:
 - The user asks something to an agent
 - We take the user question and we use an LLM to generate a better question
 - We call [PoolUtils](https://github.com/OpenAgentsInc/openagents/blob/main/app/Utils/PoolUtils.php)::sendRAGJob() with this question
-- From there a GRPC request is made to the pool, we call this Job Request
+- From there a GRPC request is made to the pool
+- This request will post a Job Request to the network and return it to the laravel app
 -  We save a reference for the Job Request in the database. The flow is suspended at this point, since the rest happens asynchronously
 ----
 - At some point in time, the pool submits a json payload to the [webhook](https://github.com/OpenAgentsInc/openagents/blob/main/app/Http/Controllers/Webhook/PoolWebhookReceiver.php)
