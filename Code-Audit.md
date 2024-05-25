@@ -33,20 +33,20 @@ Upcoming functionality:
   - More social network features
 
 ## Data models
-- Agent - A user-created chat agent
-- AgentFile - A file uploaded to an agent
-- AgentJob - ?
-- Codebase - A codebase we're indexing (incomplete)
-- Log - A simple log used by LocalLogger
-- Message - Chat messages belonging to threads
-- NostrAccount - Belongs to a User with Nostr-specific metadata
-- NostrJob - A job from Nostr associated with an Agent
-- Payment
-- PrismMultiPayment
-- PrismSinglePayment
-- SocialAccount - Belongs to a User with social-specific metadata
-- Thread - A chat with an agent
-- User - Standard user model
+- `Agent` - A user-created chat agent
+- `AgentFile` - A file uploaded to an agent
+- `AgentJob` - ?
+- `Codebase` - A codebase we're indexing (incomplete)
+- `Log` - A simple log used by LocalLogger
+- `Message` - Chat messages belonging to threads
+- `NostrAccount` - Belongs to a User with Nostr-specific metadata
+- `NostrJob` - A job from Nostr associated with an Agent
+- `Payment` - Previous implementation of prism; obsolete
+- `PrismMultiPayment` - Multi-party Lightning payment via the Prism API
+- `PrismSinglePayment` - One of the payments comprising PrismMultiPayment
+- `SocialAccount` - Belongs to a User with social-specific metadata
+- `Thread` - A chat with an agent
+- `User` - Standard user model
 
 ## Protocol communication
 
