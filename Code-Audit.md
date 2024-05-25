@@ -5,6 +5,24 @@ Here we begin auditing our main codebase.
 - We load the Agent Store summary in the empty Chat screen, including multiple heavy database calls that should be cached or lazy loaded.
 - We have complex & inconsistent handling of selectedModel/selectedAgent across Chat.php, ModelDropdown.php, ModelSelector.php, SelectedModelOrAgentTrait.php. Multiple components and classes across the app need to access the currently selected model or agent and it is difficult to identify the source of truth.
 - Inconsistent logging: We use a mix of the Log facade, a LocalLogger that writes simple logs to database, and OpenObserve which is also used by our protocol nodes. All are instantiated separately each invocation and should be consolidated (IoC?)
+- Our code connects to a grpc service we call "Pool" that acts as a gateway for the nostr network, but several classes and variables related to this where erroneously prefixed with Nostr- instead of Pool- this is inconsistent and an oversimplification, they should be renamed. eg. NostrService -> PoolService
 
 ## RAG Handshake
-- 
+Note:
+- pool : is a grpc service that acts as a gateway for the nostr network and provides some utilities
+- Job Request : a request to the network to perform a specific task
+- warm-up Job Request: a special job request that is fired just to get the network to generate or refresh cache
+
+## Flow
+- The user asks something to an agent
+- We take the user question and we use an LLM to generate a better question
+- We call [PoolUtils](https://github.com/OpenAgentsInc/openagents/blob/main/app/Utils/PoolUtils.php)::sendRAGJob() with this question
+- From there a GRPC request is made to the pool, we call this Job Request
+-  We save a reference for the Job Request in the database. The flow is suspended at this point, since the rest happens asynchronously
+----
+- At some point in time, the pool submits a json payload to the [webhook](https://github.com/OpenAgentsInc/openagents/blob/main/app/Http/Controllers/Webhook/PoolWebhookReceiver.php)
+- The payload is an array with two values [type, data] . type can be Job or Event, data is a json object
+- Currently we handle only payloads of type Job. The data of every payload of type Job, contains the full Job object as tracked by the pool
+- We parse this job object to find a result with status==3 (success)
+- We propagate this result by dispatching a [JobResultReceiverJob](https://github.com/OpenAgentsInc/openagents/blob/main/app/Jobs/JobResultReceiverJob.php)
+
