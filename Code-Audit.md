@@ -33,7 +33,7 @@ Upcoming functionality:
   - More social network features
 
 ## Data models
-Italic = forthcoming
+_Italic_ = Adding soon
 
 - `Agent` - A user-created chat agent
 - `AgentFile` - A file uploaded to an agent
