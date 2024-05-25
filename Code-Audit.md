@@ -23,10 +23,10 @@ Our app uses gRPC to communicate to one or more external services described [her
 
 We use our pool for retrieval augmented generation.
 
-Note:
-- pool : is a grpc service that acts as a gateway for the nostr network and provides some utilities
-- Job Request : a request to the network to perform a specific task
-- warm-up Job Request: a special job request that is fired just to get the network to generate or refresh cache
+### Definitions
+- Pool: This is a grpc service that acts as a gateway for the nostr network and provides some utilities.
+- Job Request: A request to the network to perform a specific task.
+- Warm-up Job Request: A special job request that is fired just to get the network to generate or refresh cache.
 
 ### Flow
 1. The user asks something to an agent.
