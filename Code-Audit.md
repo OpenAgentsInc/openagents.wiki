@@ -18,7 +18,10 @@ Our app uses gRPC to communicate to one or more external services described [her
 - `App\Utils\PoolUtils` - Provides utility functions for managing tasks and gRPC communications, including job handling and discovery services.
 - `App\Grpc\nostr` - Generated gRPC code here
 
-## RAG Handshake
+## RAG handshake
+
+We use our pool for retrieval augmented generation.
+
 Note:
 - pool : is a grpc service that acts as a gateway for the nostr network and provides some utilities
 - Job Request : a request to the network to perform a specific task
