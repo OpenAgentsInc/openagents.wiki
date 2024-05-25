@@ -9,7 +9,7 @@ Here we begin auditing our main codebase.
 
 # Background
 
-Our main repo [OpenAgentsInc/openagents](https://github.com/OpenAgentsInc/openagents) is a Laravel web application served at openagents.com.
+Our main repo [OpenAgentsInc/openagents](https://github.com/OpenAgentsInc/openagents) is a Laravel web application served at [openagents.com](https://openagents.com/).
 
 ## Protocol communication
 
