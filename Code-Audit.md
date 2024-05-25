@@ -32,6 +32,22 @@ Upcoming functionality:
   - Agent nodes UI
   - More social network features
 
+## Data models
+- Agent
+- AgentFile
+- AgentJob
+- Codebase
+- Log
+- Message
+- NostrAccount
+- NostrJob
+- Payment
+- PrismMultiPayment
+- PrismSinglePayment
+- SocialAccount
+- Thread
+- User
+
 ## Protocol communication
 
 Our app uses gRPC to communicate to one or more external services described [here](https://docs.openagents.com/architecture).
