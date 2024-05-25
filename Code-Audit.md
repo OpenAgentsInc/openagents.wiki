@@ -29,16 +29,14 @@ Note:
 - warm-up Job Request: a special job request that is fired just to get the network to generate or refresh cache
 
 ### Flow
-- The user asks something to an agent
-- We take the user question and we use an LLM to generate a better question
-- We call [PoolUtils](https://github.com/OpenAgentsInc/openagents/blob/main/app/Utils/PoolUtils.php)::sendRAGJob() with this question
-- From there a GRPC request is made to the pool
-- This request will post a Job Request to the network and return it to the laravel app
--  We save a reference for the Job Request in the database. The flow is suspended at this point, since the rest happens asynchronously
-----
-- At some point in time, the pool submits a json payload to the [webhook](https://github.com/OpenAgentsInc/openagents/blob/main/app/Http/Controllers/Webhook/PoolWebhookReceiver.php)
-- The payload is an array with two values [type, data] . type can be Job or Event, data is a json object
-- Currently we handle only payloads of type Job. The data of every payload of type Job, contains the full Job object as tracked by the pool
-- We parse this job object to find a result with status==3 (success)
-- We propagate this result by dispatching a [JobResultReceiverJob](https://github.com/OpenAgentsInc/openagents/blob/main/app/Jobs/JobResultReceiverJob.php)
-
+1. The user asks something to an agent.
+2. We take the user question and use an LLM to generate a better question.
+3. We call [PoolUtils](https://github.com/OpenAgentsInc/openagents/blob/main/app/Utils/PoolUtils.php)::sendRAGJob() with this question.
+   - From there a GRPC request is made to the pool.
+   - This request will post a Job Request to the network and return it to the Laravel app.
+   - We save a reference for the Job Request in the database. The flow is suspended at this point, since the rest happens asynchronously.
+4. At some point in time, the pool submits a JSON payload to the [webhook](https://github.com/OpenAgentsInc/openagents/blob/main/app/Http/Controllers/Webhook/PoolWebhookReceiver.php).
+   - The payload is an array with two values [type, data]. Type can be Job or Event; data is a JSON object.
+   - Currently, we handle only payloads of type Job. The data of every payload of type Job contains the full Job object as tracked by the pool.
+   - We parse this job object to find a result with status==3 (success).
+   - We propagate this result by dispatching a [JobResultReceiverJob](https://github.com/OpenAgentsInc/openagents/blob/main/app/Jobs/JobResultReceiverJob.php).
