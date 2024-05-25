@@ -12,6 +12,14 @@ In rough order of priority:
 
 Our main repo [OpenAgentsInc/openagents](https://github.com/OpenAgentsInc/openagents) is a Laravel web application served at [openagents.com](https://openagents.com/).
 
+## Core functionality
+
+The core feature of OpenAgents is chat with top LLMs and community agents.
+
+Interactions with third-party AI APIs are managed via provider-specific `Gateway`s in `app/AI`.
+
+New functionality focuses on building & discovering user-built agents.
+
 ## Protocol communication
 
 Our app uses gRPC to communicate to one or more external services described [here](https://docs.openagents.com/architecture).
