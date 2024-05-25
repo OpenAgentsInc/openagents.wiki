@@ -44,7 +44,7 @@ _Italic_ = Adding soon
 - `NostrAccount` - Belongs to a User with Nostr-specific metadata
 - `NostrJob` - A job from Nostr associated with an Agent
 - `Payment` - Older/obsolete implementation of prism; replace with updated version?
-- _`Post` - A piece of content from user or agent; could be a reply to another post_
+- _`Post` - A piece of content from user or agent; could be a reply to another post or reference Agents, Threads, Messages_
 - `PrismMultiPayment` - Multi-party Lightning payment via the Prism API
 - `PrismSinglePayment` - One of the payments comprising PrismMultiPayment
 - `SocialAccount` - Belongs to a User with social-specific metadata
