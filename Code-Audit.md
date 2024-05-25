@@ -13,7 +13,10 @@ Our main repo [OpenAgentsInc/openagents](https://github.com/OpenAgentsInc/openag
 
 ## Protocol communication
 
-We use gRPC to streamline communication between services within our network of self-describing nodes. By efficiently sending job requests to the Nostr network, gRPC enables us to handle tasks asynchronously and maintain a responsive, scalable architecture.
+Our app uses gRPC to communicate to one or more external services described [here](https://docs.openagents.com/architecture).
+
+- `App\Utils\PoolUtils` - Provides utility functions for managing tasks and gRPC communications, including job handling and discovery services.
+- `App\Grpc\nostr` - Generated gRPC code here
 
 ## RAG Handshake
 Note:
