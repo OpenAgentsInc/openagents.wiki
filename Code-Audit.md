@@ -29,6 +29,7 @@ Upcoming functionality:
   - Agent plugins UI
 - Q3
   - Agent nodes UI
+  - More social network features
 
 ## Protocol communication
 
