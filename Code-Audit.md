@@ -35,7 +35,7 @@ Upcoming functionality:
 ## Data models
 - `Agent` - A user-created chat agent
 - `AgentFile` - A file uploaded to an agent
-- `AgentJob` - ?
+- `AgentJob` - Deprecated(?)
 - `Codebase` - A codebase we're indexing (incomplete)
 - `Log` - A simple log used by LocalLogger
 - `Message` - Chat messages belonging to threads
