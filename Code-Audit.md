@@ -12,6 +12,7 @@ In rough order of priority:
 # Questions
 - How can we maximize test coverage of Livewire components?
 - Is Pusher best / most scalable for broadcasting? (vs. Reverb/Wave)
+- What are best practices for supporting multiple authentication providers? (social/email/custom)
 
 # Background
 
