@@ -10,7 +10,7 @@ In rough order of priority:
 - Our code connects to a gRPC service we call "Pool" that acts as a gateway to the Nostr network, but several classes and variables related to this where erroneously prefixed with Nostr- instead of Pool. This is inconsistent and an oversimplification, they should be renamed: eg. NostrService -> PoolService
 
 # Questions
-- How can we maximize test coverage of Livewire components?
+- How can we maximize test coverage / readability / simplicity of Livewire components?
 - Is Pusher best / most scalable for broadcasting? (vs. Reverb/Wave)
 - What are best practices for supporting multiple authentication providers? (social/email/custom)
 
