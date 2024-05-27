@@ -29,7 +29,8 @@ How OpenAgents handles payments. See also [Flow of Funds](https://github.com/Ope
 
 ## Protocol Payments
 
-_TBD_
+TBD. Will likely include a mix of L402, Nostr Wallet Connect, & optional ecash.
+
 
 ## Data Models (Platform)
 
