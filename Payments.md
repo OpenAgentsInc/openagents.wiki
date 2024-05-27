@@ -30,3 +30,7 @@ How OpenAgents handles payments. See also [Flow of Funds](https://github.com/Ope
 ## Protocol Payments
 
 _TBD_
+
+## Data Models (Platform)
+
+- Payment
