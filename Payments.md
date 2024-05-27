@@ -1,5 +1,4 @@
-## Platform vs. Protocol Payments
-
+How OpenAgents handles payments. See also [Flow of Funds](https://github.com/OpenAgentsInc/openagents/wiki/Flow-of-Funds).
 
 ## Definitions
 
@@ -13,6 +12,8 @@
 - `User` - Anyone with an account on our Platform
 - `Agent` - Intelligent software created by a User on our Platform
 
+## Platform Payments
 
+## Protocol Payments
 
 
