@@ -29,7 +29,7 @@ How OpenAgents handles payments. See also [Flow of Funds](https://github.com/Ope
 
 ## Protocol Payments
 
-Decentralized user/agent payments with no dependencies on the Platform.
+Protocol payments are decentralized user/agent payments with no dependencies on the Platform, instead using our network of Nostr-based [service nodes](https://github.com/OpenAgentsInc/openagents-pool).
 
 Will likely include a mix of L402, Nostr Wallet Connect, & optional ecash.
 
