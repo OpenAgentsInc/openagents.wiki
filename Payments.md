@@ -14,6 +14,14 @@ How OpenAgents handles payments. See also [Flow of Funds](https://github.com/Ope
 
 ## Platform Payments
 
+- User does something valuable, earns a Payment of some Currency which increments their Balance
+- User can trigger a Payout any time, withdrawing Currency to an external account
+  - Initially supported: Bitcoin Lightning (invoice or Lightning address)
+  - Eventually: Bank account via Stripe
+- User can trigger a Payin any time, adding Currency to their Platform Balance
+  - Initially supported: Bitcoin Lightning
+  - Soon: Credit cards via Stripe
+
 ## Protocol Payments
 
 _TBD_
