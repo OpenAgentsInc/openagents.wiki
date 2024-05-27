@@ -33,4 +33,96 @@ _TBD_
 
 ## Data Models (Platform)
 
-- Payment
+- **Payment**
+  - **Properties:**
+    - `id` (integer)
+    - `source_id` (integer, polymorphic relation)
+    - `source_type` (string, polymorphic relation)
+    - `currency` (enum, ['BTC', 'USD', 'USD-ecash'])
+    - `amount` (decimal)
+    - `created_at` (timestamp)
+    - `updated_at` (timestamp)
+  - **Relationships:**
+    - `source()` - polymorphic relationship (User or Agent)
+    - `destinations()` - many-to-many polymorphic relationship (Users)
+    - `destinationAgents()` - many-to-many polymorphic relationship (Agents)
+    
+- **Payout**
+  - **Properties:**
+    - `id` (integer)
+    - `user_id` (integer, foreign key)
+    - `currency` (enum, ['BTC', 'USD', 'USD-ecash'])
+    - `amount` (decimal)
+    - `status` (string)
+    - `created_at` (timestamp)
+    - `updated_at` (timestamp)
+  - **Relationships:**
+    - `user()` - belongs to User
+
+- **Payin**
+  - **Properties:**
+    - `id` (integer)
+    - `user_id` (integer, foreign key)
+    - `currency` (enum, ['BTC', 'USD', 'USD-ecash'])
+    - `amount` (decimal)
+    - `status` (string)
+    - `created_at` (timestamp)
+    - `updated_at` (timestamp)
+  - **Relationships:**
+    - `user()` - belongs to User
+
+- **Balance**
+  - **Properties:**
+    - `id` (integer)
+    - `holder_id` (integer, polymorphic relation)
+    - `holder_type` (string, polymorphic relation)
+    - `currency` (enum, ['BTC', 'USD', 'USD-ecash'])
+    - `amount` (decimal)
+    - `created_at` (timestamp)
+    - `updated_at` (timestamp)
+  - **Relationships:**
+    - `holder()` - polymorphic relationship (User or Agent)
+
+- **Currency**
+  - Enum values: `BTC`, `USD`, `USD-ecash`
+
+- **User**
+  - **Properties:**
+    - `id` (integer)
+    - `name` (string)
+    - `email` (string)
+    - `password` (string)
+    - `created_at` (timestamp)
+    - `updated_at` (timestamp)
+  - **Relationships:**
+    - `outgoingPayments()` - morphMany Payment (as source)
+    - `incomingPayments()` - morphToMany Payment (as destination)
+    - `payouts()` - hasMany Payout
+    - `payins()` - hasMany Payin
+    - `balances()` - morphMany Balance
+
+- **Agent**
+  - **Properties:**
+    - `id` (integer)
+    - `user_id` (integer, foreign key)
+    - `name` (string)
+    - `description` (text)
+    - `created_at` (timestamp)
+    - `updated_at` (timestamp)
+  - **Relationships:**
+    - `creator()` - belongs to User (user_id)
+    - `outgoingPayments()` - morphMany Payment (as source)
+    - `incomingPayments()` - morphToMany Payment (as destination)
+    - `balances()` - morphMany Balance
+
+- **PaymentTarget** (Pivot Table)
+  - **Properties:**
+    - `id` (integer)
+    - `payment_id` (integer, foreign key)
+    - `destination_id` (integer, polymorphic relation)
+    - `destination_type` (string, polymorphic relation)
+    - `created_at` (timestamp)
+    - `updated_at` (timestamp)
+  - **Relationships:**
+    - `payment()` - belongs to Payment
+    - `destination()` - polymorphic relationship (User or Agent)
