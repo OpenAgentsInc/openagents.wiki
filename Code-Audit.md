@@ -7,7 +7,7 @@ In rough order of priority:
 - We have complex & inconsistent handling of selectedModel/selectedAgent across Chat.php, ModelDropdown.php, ModelSelector.php, SelectedModelOrAgentTrait.php. Multiple components and classes across the app need to access the currently selected model or agent and it is difficult to identify the source of truth.
 - We load the [FeaturedAgents](https://github.com/OpenAgentsInc/openagents/blob/main/app/Livewire/FeaturedAgents.php) component in the empty Chat screen, including multiple heavy database calls (via [Agent.php](https://github.com/OpenAgentsInc/openagents/blob/main/app/Models/Agent.php) attributes) that should be cached, lazy loaded, or otherwise refactored.
 - Inconsistent logging: We use a mix of the Log facade, a LocalLogger that writes simple logs to database, and OpenObserve which is also used by our protocol nodes. All are instantiated separately each invocation and should be consolidated to use dependency injection.
-- ~~We have a lot of database migrations that could be consolidated for easier inspection of a database's table structure, if we have a process to do this safely in production~~ _**Done**_
+- **Completed:** ~~We have a lot of database migrations that could be consolidated for easier inspection of a database's table structure, if we have a process to do this safely in production~~ 
 - Our code connects to a gRPC service we call "Pool" that acts as a gateway to the Nostr network, but several classes and variables related to this where erroneously prefixed with Nostr- instead of Pool. This is inconsistent and an oversimplification, they should be renamed: eg. NostrService -> PoolService
 
 # Questions
