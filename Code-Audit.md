@@ -30,7 +30,7 @@ Recently added functionality (re Agent Store) focuses on creating & discovering 
 Upcoming functionality:
 
 - May
-  - Pay-as-you-go revenue-sharing
+  - Pay-as-you-go revenue-sharing [[Details](https://github.com/OpenAgentsInc/openagents/wiki/Payments)]
 - June 
   - Profiles & comments
   - Agent plugins UI
