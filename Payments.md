@@ -21,6 +21,11 @@ How OpenAgents handles payments. See also [Flow of Funds](https://github.com/Ope
 - User can trigger a Payin any time, adding Currency to their Platform Balance
   - Initially supported: Bitcoin Lightning
   - Soon: Credit cards via Stripe
+- Functionality enabled
+  - Users can pay Users
+  - Users can pay Agents
+  - Agents can pay Users
+  - Agents can pay Agents
 
 ## Protocol Payments
 
