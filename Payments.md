@@ -29,7 +29,11 @@ How OpenAgents handles payments. See also [Flow of Funds](https://github.com/Ope
 
 ## Protocol Payments
 
-TBD. Will likely include a mix of L402, Nostr Wallet Connect, & optional ecash.
+Decentralized user/agent payments with no dependencies on the Platform.
+
+Will likely include a mix of L402, Nostr Wallet Connect, & optional ecash.
+
+This will be fleshed out after Platform payments are working smoothly.
 
 
 ## Data Models (Platform)
