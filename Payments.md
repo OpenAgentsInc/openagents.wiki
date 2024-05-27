@@ -33,19 +33,17 @@ _TBD_
 
 ## Data Models (Platform)
 
+
 - **Payment**
   - **Properties:**
     - `id` (integer)
-    - `source_id` (integer, polymorphic relation)
-    - `source_type` (string, polymorphic relation)
     - `currency` (enum, ['BTC', 'USD', 'USD-ecash'])
     - `amount` (decimal)
     - `created_at` (timestamp)
     - `updated_at` (timestamp)
   - **Relationships:**
-    - `source()` - polymorphic relationship (User or Agent)
-    - `destinations()` - many-to-many polymorphic relationship (Users)
-    - `destinationAgents()` - many-to-many polymorphic relationship (Agents)
+    - `sources()` - many-to-many polymorphic relationship (Users and Agents)
+    - `destinations()` - many-to-many polymorphic relationship (Users and Agents)
     
 - **Payout**
   - **Properties:**
@@ -95,7 +93,7 @@ _TBD_
     - `created_at` (timestamp)
     - `updated_at` (timestamp)
   - **Relationships:**
-    - `outgoingPayments()` - morphMany Payment (as source)
+    - `outgoingPayments()` - morphToMany Payment (as source)
     - `incomingPayments()` - morphToMany Payment (as destination)
     - `payouts()` - hasMany Payout
     - `payins()` - hasMany Payin
@@ -111,11 +109,23 @@ _TBD_
     - `updated_at` (timestamp)
   - **Relationships:**
     - `creator()` - belongs to User (user_id)
-    - `outgoingPayments()` - morphMany Payment (as source)
+    - `outgoingPayments()` - morphToMany Payment (as source)
     - `incomingPayments()` - morphToMany Payment (as destination)
     - `balances()` - morphMany Balance
 
-- **PaymentTarget** (Pivot Table)
+- **PaymentSource** (Pivot Table for Sources)
+  - **Properties:**
+    - `id` (integer)
+    - `payment_id` (integer, foreign key)
+    - `source_id` (integer, polymorphic relation)
+    - `source_type` (string, polymorphic relation)
+    - `created_at` (timestamp)
+    - `updated_at` (timestamp)
+  - **Relationships:**
+    - `payment()` - belongs to Payment
+    - `source()` - polymorphic relationship (User or Agent)
+
+- **PaymentDestination** (Pivot Table for Destinations)
   - **Properties:**
     - `id` (integer)
     - `payment_id` (integer, foreign key)
