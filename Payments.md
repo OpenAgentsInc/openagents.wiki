@@ -6,7 +6,7 @@ How OpenAgents handles payments. See also [Flow of Funds](https://github.com/Ope
 - `Payout` - A withdrawal of Currency from the Platform to a User's external account
 - `Payin` - A deposit of Currency to the Platform, crediting a User Balance
 - `Balance` - An amount of Currency held by a User or Agent
-- `Currency` - A denomination (bitcoin, USD, ecash) held in a Balance
+- `Currency` - A denomination (bitcoin, USD, ecash, Taproot asset) held in a Balance
 - `Platform` - The website OpenAgents.com operated by OpenAgents, Inc.
 - `Protocol` - The OpenAgents network of nodes operated by community participants
 - `User` - Anyone with an account on our Platform
