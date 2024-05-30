@@ -95,3 +95,4 @@
 95. [Streaming Money](https://x.com/OpenAgentsInc/status/1795078569128755648)
 96. [Payments & Payouts](https://x.com/OpenAgentsInc/status/1795535732032831719)
 97. [User Pays Agent](https://x.com/OpenAgentsInc/status/1795879532525695228)
+98. [Agent Revenue Sharing](https://x.com/OpenAgentsInc/status/1796195661752246705)
