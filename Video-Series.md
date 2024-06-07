@@ -97,3 +97,4 @@
 97. [User Pays Agent](https://x.com/OpenAgentsInc/status/1795879532525695228)
 98. [Agent Revenue Sharing](https://x.com/OpenAgentsInc/status/1796195661752246705)
 99. [Lightning Addresses](https://x.com/OpenAgentsInc/status/1797738481097077001)
+100. [Looking Ahead](https://x.com/OpenAgentsInc/status/1798870330418831627)
