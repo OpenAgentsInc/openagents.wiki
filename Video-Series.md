@@ -103,3 +103,4 @@
 103. [Planning AutoDev Agents](https://x.com/OpenAgentsInc/status/1804182987350606055)
 104. [Tour of Devin Clones](https://x.com/OpenAgentsInc/status/1804943886143439272)
 105. [Reaction: Progrium Technology Thesis](https://x.com/OpenAgentsInc/status/1805320338064261219)
+106. [Brainstorming Agentic Artifacts](https://x.com/OpenAgentsInc/status/1805676785390305377)
