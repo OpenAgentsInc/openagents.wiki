@@ -105,3 +105,5 @@
 105. [Reaction: Progrium Technology Thesis](https://x.com/OpenAgentsInc/status/1805320338064261219)
 106. [Brainstorming Agentic Artifacts](https://x.com/OpenAgentsInc/status/1805676785390305377)
 107. [Codebase Indexing via Greptile](https://x.com/OpenAgentsInc/status/1806002683649667592)
+108. [GitHub File Explorer](https://x.com/OpenAgentsInc/status/1806401750171373650)
+109. [Exploring OpenDevin & CodeAct](https://x.com/OpenAgentsInc/status/1806471593779937581)
