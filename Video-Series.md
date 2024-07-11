@@ -108,3 +108,4 @@
 108. [GitHub File Explorer](https://x.com/OpenAgentsInc/status/1806401750171373650)
 109. [Exploring OpenDevin & CodeAct](https://x.com/OpenAgentsInc/status/1806471593779937581)
 110. [AutoDev Planner](https://x.com/OpenAgentsInc/status/1807873693613543523)
+111. [Heads-Up Display](https://x.com/OpenAgentsInc/status/1811428988385939793)
