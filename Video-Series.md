@@ -112,3 +112,4 @@
 112. [Using AutoDev](https://x.com/OpenAgentsInc/status/1815818389983564079)
 113. [Agent Memories & Reflections](https://x.com/OpenAgentsInc/status/1816269923414327630)
 114. [Planning & Execution](https://x.com/OpenAgentsInc/status/1816689418809319911)
+115. [AutoDev as Pair Programmer](https://x.com/OpenAgentsInc/status/1818436887746347182)
