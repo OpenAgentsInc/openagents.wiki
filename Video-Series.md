@@ -114,3 +114,4 @@
 114. [Planning & Execution](https://x.com/OpenAgentsInc/status/1816689418809319911)
 115. [AutoDev as Pair Programmer](https://x.com/OpenAgentsInc/status/1818436887746347182)
 116. [3D Multiplayer](https://x.com/OpenAgentsInc/status/1819071289740644563)
+117. [AutoDev Git Diffs](https://x.com/OpenAgentsInc/status/1819475835713474868)
