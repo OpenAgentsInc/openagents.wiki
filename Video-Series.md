@@ -117,3 +117,4 @@
 117. [AutoDev Git Diffs](https://x.com/OpenAgentsInc/status/1819475835713474868)
 118. [Version Two](https://x.com/OpenAgentsInc/status/1821751383227347101)
 119. [v2 Beta Launch](https://x.com/OpenAgentsInc/status/1823109640357339628)
+120. [Exploring SWE-bench Verified](https://x.com/OpenAgentsInc/status/1823454256596213969)
