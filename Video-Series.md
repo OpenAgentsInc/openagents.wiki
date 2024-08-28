@@ -120,3 +120,4 @@
 120. [Exploring SWE-bench Verified](https://x.com/OpenAgentsInc/status/1823454256596213969)
 121. [SWE-bench Planning](https://x.com/OpenAgentsInc/status/1823896252460704139)
 122. [Codebase Indexing via GraphRAG](https://x.com/OpenAgentsInc/status/1825094346938401060)
+123. [GitHub Issues to Pull Requests](https://x.com/OpenAgentsInc/status/1828629873063014755)
