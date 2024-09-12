@@ -122,3 +122,4 @@
 122. [Codebase Indexing via GraphRAG](https://x.com/OpenAgentsInc/status/1825094346938401060)
 123. [GitHub Issues to Pull Requests](https://x.com/OpenAgentsInc/status/1828629873063014755)
 124. [Magic AI = Deep State](https://x.com/OpenAgentsInc/status/1829238237925458015)
+125. [The Master Plan](https://x.com/OpenAgentsInc/status/1834087017132511419)
