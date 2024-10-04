@@ -125,3 +125,4 @@
 125. [The Master Plan](https://x.com/OpenAgentsInc/status/1834087017132511419)
 126. [OpenPress and the End of WordPress](https://x.com/OpenAgentsInc/status/1841710204691288356)
 127. [Hello OpenPress](https://x.com/OpenAgentsInc/status/1841932736384139366)
+128. [Styling OpenPress](https://x.com/OpenAgentsInc/status/1842019533470531729)
