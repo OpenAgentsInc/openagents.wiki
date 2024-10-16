@@ -126,3 +126,4 @@
 126. [OpenPress and the End of WordPress](https://x.com/OpenAgentsInc/status/1841710204691288356)
 127. [Hello OpenPress](https://x.com/OpenAgentsInc/status/1841932736384139366)
 128. [Styling OpenPress](https://x.com/OpenAgentsInc/status/1842019533470531729)
+129. [Hosting OpenPress](https://x.com/OpenAgentsInc/status/1842353777816289527)
