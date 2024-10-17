@@ -129,3 +129,5 @@
 129. [Hosting OpenPress](https://x.com/OpenAgentsInc/status/1842353777816289527)
 130. [OpenAgents <> OpenPress](https://x.com/OpenAgentsInc/status/1846420419932307507)
 131. [v3 Landing Page](https://x.com/OpenAgentsInc/status/1846759852845990003)
+132. [v3 Core Feature](https://x.com/OpenAgentsInc/status/1846967946947776716)
+133. [HTMX Server Sent Events, Part 2](https://x.com/OpenAgentsInc/status/1847028603969560599)
