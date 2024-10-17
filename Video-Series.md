@@ -128,3 +128,4 @@
 128. [Styling OpenPress](https://x.com/OpenAgentsInc/status/1842019533470531729)
 129. [Hosting OpenPress](https://x.com/OpenAgentsInc/status/1842353777816289527)
 130. [OpenAgents <> OpenPress](https://x.com/OpenAgentsInc/status/1846420419932307507)
+131. [v3 Landing Page](https://x.com/OpenAgentsInc/status/1846759852845990003)
