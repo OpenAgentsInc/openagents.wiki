@@ -132,3 +132,4 @@
 132. [v3 Core Feature](https://x.com/OpenAgentsInc/status/1846967946947776716)
 133. [HTMX Server Sent Events, Part 2](https://x.com/OpenAgentsInc/status/1847028603969560599)
 134. [Inescapable Inertia](https://x.com/OpenAgentsInc/status/1849537050212511922)
+135. [Agentic CRM Design](https://x.com/OpenAgentsInc/status/1851854221504635125)
