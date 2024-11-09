@@ -134,3 +134,4 @@
 134. [Inescapable Inertia](https://x.com/OpenAgentsInc/status/1849537050212511922)
 135. [Agentic CRM Design](https://x.com/OpenAgentsInc/status/1851854221504635125)
 136. [Teams](https://x.com/OpenAgentsInc/status/1852031199750811916)
+137. [Projects](https://x.com/OpenAgentsInc/status/1852082485141573657)
