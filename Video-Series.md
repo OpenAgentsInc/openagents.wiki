@@ -135,3 +135,4 @@
 135. [Agentic CRM Design](https://x.com/OpenAgentsInc/status/1851854221504635125)
 136. [Teams](https://x.com/OpenAgentsInc/status/1852031199750811916)
 137. [Projects](https://x.com/OpenAgentsInc/status/1852082485141573657)
+138. [Year One Recap](https://x.com/OpenAgentsInc/status/1855464290771247126)
