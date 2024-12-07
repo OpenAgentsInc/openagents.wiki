@@ -137,3 +137,4 @@
 137. [Projects](https://x.com/OpenAgentsInc/status/1852082485141573657)
 138. [Year One Recap](https://x.com/OpenAgentsInc/status/1855464290771247126)
 139. [Going Mobile](https://x.com/OpenAgentsInc/status/1864878103853477910)
+140. [Open-Sourcing Onyx](https://x.com/OpenAgentsInc/status/1865245296097210497)
