@@ -141,3 +141,4 @@
 141. [One Market](https://x.com/OpenAgentsInc/status/1866351898376405220)
 142. [Data Vending Machines](https://x.com/OpenAgentsInc/status/1866695147632889902)
 143. [Onyx as Bitcoin Wallet](https://x.com/OpenAgentsInc/status/1867070611928846640)
+144. [Pylon and the Model Context Protocol](https://x.com/OpenAgentsInc/status/1867458253661114610)
