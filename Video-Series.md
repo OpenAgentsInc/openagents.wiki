@@ -143,3 +143,4 @@
 143. [Onyx as Bitcoin Wallet](https://x.com/OpenAgentsInc/status/1867070611928846640)
 144. [Pylon and the Model Context Protocol](https://x.com/OpenAgentsInc/status/1867458253661114610)
 145. [Going Local](https://x.com/OpenAgentsInc/status/1867815868131836103)
+146. [Sensemaking: Drones](https://x.com/OpenAgentsInc/status/1868910035281051854)
