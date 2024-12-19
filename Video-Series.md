@@ -145,3 +145,4 @@
 145. [Going Local](https://x.com/OpenAgentsInc/status/1867815868131836103)
 146. [Sensemaking: Drones](https://x.com/OpenAgentsInc/status/1868910035281051854)
 147. [Planning a Data Marketplace](https://x.com/AtlantisPleb/status/1869222178526527907)
+148. [Exploring the Genesis Physics Engine](https://x.com/OpenAgentsInc/status/1869631823182975426)
