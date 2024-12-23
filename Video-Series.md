@@ -144,7 +144,7 @@
 144. [Pylon and the Model Context Protocol](https://x.com/OpenAgentsInc/status/1867458253661114610)
 145. [Going Local](https://x.com/OpenAgentsInc/status/1867815868131836103)
 146. [Sensemaking: Drones](https://x.com/OpenAgentsInc/status/1868910035281051854)
-147. [Planning a Data Marketplace](https://x.com/AtlantisPleb/status/1869222178526527907)
+147. [Planning a Data Marketplace](https://x.com/OpenAgentsInc/status/1869220404079800704)
 148. [Exploring the Genesis Physics Engine](https://x.com/OpenAgentsInc/status/1869631823182975426)
 149. [Onyx Beta Launch](https://x.com/OpenAgentsInc/status/1870030269916340610)
 150. [Neutrality Wins](https://x.com/OpenAgentsInc/status/1870373254197613052)
