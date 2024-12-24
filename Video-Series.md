@@ -148,3 +148,4 @@
 148. [Exploring the Genesis Physics Engine](https://x.com/OpenAgentsInc/status/1869631823182975426)
 149. [Onyx Beta Launch](https://x.com/OpenAgentsInc/status/1870030269916340610)
 150. [Neutrality Wins](https://x.com/OpenAgentsInc/status/1870373254197613052)
+151. [Speak to Onyx](https://x.com/OpenAgentsInc/status/1871390476705947913)
