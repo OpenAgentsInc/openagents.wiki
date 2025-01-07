@@ -1,3 +1,3 @@
-AgentGraph is a protocol for composing agents and data sources. 
+AgentGraph is a protocol for composing agents from open knowledge graphs. 
 
-It builds on Nostr and uses Bitcoin Lightning where appropriate.
+It builds on Nostr and uses Bitcoin for payments.
