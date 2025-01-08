@@ -17,6 +17,11 @@ AgentGraph is a protocol for composing agents from open knowledge graphs.
    - Introduces **kind `1985`** for labeling events or users with tags like “verified,” “disputed,” “sensitive,” etc.
    - Perfect for marking OSINT data with curated statuses (e.g. “Needs Confirmation,” “Official Source,” “Potential Psyop,” etc.).
 
+3. **NIP-44: Encrypted Payloads**
+
+   - **Encrypt Anything**: Data payloads can be securely encrypted and attached to events.
+   - **Versioned Algorithms**: Supports multiple encryption standards for flexibility and future-proofing.
+
 4. **NIP-56: Reporting**
 
    - Uses **kind `1984`** to flag or report events.
