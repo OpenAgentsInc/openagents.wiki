@@ -7,3 +7,5 @@ One loop I want is agents to write code in a Rust app, compile & run tests right
 Agent should start from a plan. The plan may be a standalone piece of content like a Markdown doc or a GitHub issue. For the MVP we can use GitHub as source of truth for plans and docs though we'll want to plan to have only optional dependencies on GitHub not full dependencies where our service stops working in case of GitHub outage.
 
 Users must be able to see a stream of updates on openagents.com as the agent works and interact with it.
+
+That agent chat should also be compatible with [docs/htmx-nostr-chat.md](docs/htmx-nostr-chat.md) so multiple users can interact with the agent, like the agent could have an associated NIP28 channel it posts updates in.
