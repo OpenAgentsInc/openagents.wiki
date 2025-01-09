@@ -3,3 +3,7 @@ Until this point all agentic processes in OpenAgents products have been loops ru
 Building this in our new Rust app at https://github.com/OpenAgentsInc/openagents
 
 One loop I want is agents to write code in a Rust app, compile & run tests right away, and make changes based on any errors. This must occur locally and not use slow/expensive CI.
+
+Agent should start from a plan. The plan may be a standalone piece of content like a Markdown doc or a GitHub issue. For the MVP we can use GitHub as source of truth for plans and docs though we'll want to plan to have only optional dependencies on GitHub not full dependencies where our service stops working in case of GitHub outage.
+
+Users must be able to see a stream of updates on openagents.com as the agent works and interact with it.
