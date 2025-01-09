@@ -1,0 +1,1 @@
+Until this point all agentic processes in OpenAgents products have been loops running in browser using the multiple tool use looping from the Vercel AI SDK. This has been fine for close oversight of agents making large changes to a codebase, but limiting because it requires the user to have a browser tab open. Next we need to move this to a background asynchronous process.
