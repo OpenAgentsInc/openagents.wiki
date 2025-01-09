@@ -11,3 +11,7 @@ Agent should start from a plan. The plan may be a standalone piece of content li
 Users must be able to see a stream of updates on openagents.com as the agent works and interact with it.
 
 That agent chat should also be compatible with [docs/htmx-nostr-chat.md](docs/htmx-nostr-chat.md) so multiple users can interact with the agent, like the agent could have an associated NIP28 channel it posts updates in.
+
+Frontend for this is in static/. Note how we adapted the demo htmx-nostr code from fiatjaf to implement basic NIP28 functionality. We want to repeat that process, writing extensions for htmx, that add whatever functionality needed to interact with nostr and/or our Rust backend as needed.
+
+We need to identify what should be handled by our backend and what should be handled by Nostr.
