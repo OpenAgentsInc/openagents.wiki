@@ -14,4 +14,4 @@ That agent chat should also be compatible with [docs/htmx-nostr-chat.md](docs/ht
 
 Frontend for this is in static/. Note how we adapted the demo htmx-nostr code from fiatjaf to implement basic NIP28 functionality. We want to repeat that process, writing extensions for htmx, that add whatever functionality needed to interact with nostr and/or our Rust backend as needed.
 
-We need to identify what should be handled by our backend and what should be handled by Nostr.
+We need to identify what should be handled by our backend and what should be handled by Nostr. Let's consider ONLY having our Rust app be itself a Nostr client, like use Nostr for storage etc. May have it be also a Nostr relay itself, at least partially.
