@@ -1,3 +1,5 @@
 Until this point all agentic processes in OpenAgents products have been loops running in browser using the multiple tool use looping from the Vercel AI SDK. This has been fine for close oversight of agents making large changes to a codebase, but limiting because it requires the user to have a browser tab open. Next we need to move this to a background asynchronous process. We also now have a good idea of what prompts and guardrails are needed to give more latitude to long-running agents so they can be productive over longer timeframes and allowing multiple at a time. 
 
 Building this in our new Rust app at https://github.com/OpenAgentsInc/openagents
+
+One loop I want is agents to write code in a Rust app, compile & run tests right away, and make changes based on any errors. This must occur locally and not use slow/expensive CI.
