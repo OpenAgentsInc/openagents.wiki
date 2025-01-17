@@ -153,3 +153,4 @@
 153. [High-Velocity Bitcoin](https://x.com/OpenAgentsInc/status/1874317831497462144)
 154. [Agentic OSINT](https://x.com/OpenAgentsInc/status/1875380960658681918)
 155. [Open Knowledge Graph](https://x.com/OpenAgentsInc/status/1876857763504046458)
+156. [Aider Repo Maps](https://x.com/OpenAgentsInc/status/1880151071706026012)
