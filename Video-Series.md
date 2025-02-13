@@ -158,3 +158,4 @@
 158. [Quest for the Holy Grail](https://x.com/OpenAgentsInc/status/1888019235063927061)
 159. [Onyx Repo Maps](https://x.com/OpenAgentsInc/status/1889540491143692592)
 160. [Relevant Files](https://x.com/OpenAgentsInc/status/1889766594798379419)
+161. [Basic Coding Loop](https://x.com/OpenAgentsInc/status/1889912687770882160)
