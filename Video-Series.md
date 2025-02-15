@@ -160,3 +160,4 @@
 160. [Relevant Files](https://x.com/OpenAgentsInc/status/1889766594798379419)
 161. [Basic Coding Loop](https://x.com/OpenAgentsInc/status/1889912687770882160)
 162. [Reasoning Stream](https://x.com/OpenAgentsInc/status/1890317831784333595)
+163. [Issue Reasoning Demo](https://x.com/OpenAgentsInc/status/1890616487536111878)
