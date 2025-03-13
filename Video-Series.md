@@ -162,3 +162,4 @@
 162. [Reasoning Stream](https://x.com/OpenAgentsInc/status/1890317831784333595)
 163. [Issue Reasoning Demo](https://x.com/OpenAgentsInc/status/1890616487536111878)
 164. [The New OpenAgents.com](https://x.com/OpenAgentsInc/status/1900279256606794235)
+165. [Integrating MCP via AI SDK](https://x.com/OpenAgentsInc/status/1900282953244303440)
