@@ -161,3 +161,4 @@
 161. [Basic Coding Loop](https://x.com/OpenAgentsInc/status/1889912687770882160)
 162. [Reasoning Stream](https://x.com/OpenAgentsInc/status/1890317831784333595)
 163. [Issue Reasoning Demo](https://x.com/OpenAgentsInc/status/1890616487536111878)
+164. [The New OpenAgents.com](https://x.com/OpenAgentsInc/status/1900279256606794235)
