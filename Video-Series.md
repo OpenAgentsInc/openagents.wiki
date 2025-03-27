@@ -165,3 +165,4 @@
 165. [Integrating MCP via AI SDK](https://x.com/OpenAgentsInc/status/1900282953244303440)
 166. [OpenAI Delenda Est](https://x.com/OpenAgentsInc/status/1900430864623768056)
 167. [Overnight Agent](https://x.com/OpenAgentsInc/status/1901964880594313542)
+168. [Remote MCP Server & Client](https://x.com/OpenAgentsInc/status/1905107323279855799)
