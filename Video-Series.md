@@ -166,3 +166,4 @@
 166. [OpenAI Delenda Est](https://x.com/OpenAgentsInc/status/1900430864623768056)
 167. [Overnight Agent](https://x.com/OpenAgentsInc/status/1901964880594313542)
 168. [Remote MCP Server & Client](https://x.com/OpenAgentsInc/status/1905107323279855799)
+169. [Agent Payments API](https://x.com/OpenAgentsInc/status/1919419077887410389)
