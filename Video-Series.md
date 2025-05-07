@@ -168,3 +168,4 @@
 168. [Remote MCP Server & Client](https://x.com/OpenAgentsInc/status/1905107323279855799)
 169. [Agent Payments API](https://x.com/OpenAgentsInc/status/1919419077887410389)
 170. [Commander](https://x.com/OpenAgentsInc/status/1919797578452869267)
+171. [Visualizing Agent Payments](https://x.com/OpenAgentsInc/status/1920222323963277553)
