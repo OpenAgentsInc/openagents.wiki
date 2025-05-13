@@ -170,3 +170,4 @@
 170. [Commander](https://x.com/OpenAgentsInc/status/1919797578452869267)
 171. [Visualizing Agent Payments](https://x.com/OpenAgentsInc/status/1920222323963277553)
 172. [Sync Engine](https://x.com/OpenAgentsInc/status/1920707845831409670)
+173. [OpenAgents Bitcoin Wallet](https://x.com/OpenAgentsInc/status/1922303008617984363)
