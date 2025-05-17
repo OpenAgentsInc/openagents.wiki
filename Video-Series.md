@@ -173,3 +173,4 @@
 173. [OpenAgents Bitcoin Wallet](https://x.com/OpenAgentsInc/status/1922303008617984363)
 174. [GPUtopia 2.0](https://x.com/OpenAgentsInc/status/1922738011621687492)
 175. [Commander v0.0.1](https://x.com/OpenAgentsInc/status/1923126952870703509)
+176. [Hand Tracking](https://x.com/OpenAgentsInc/status/1923548136762466798)
