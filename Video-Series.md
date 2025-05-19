@@ -174,3 +174,4 @@
 174. [GPUtopia 2.0](https://x.com/OpenAgentsInc/status/1922738011621687492)
 175. [Commander v0.0.1](https://x.com/OpenAgentsInc/status/1923126952870703509)
 176. [Hand Tracking](https://x.com/OpenAgentsInc/status/1923548136762466798)
+177. [Commander as Nostr Client](https://x.com/OpenAgentsInc/status/1924525410424938660)
