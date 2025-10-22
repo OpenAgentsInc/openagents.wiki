@@ -188,3 +188,4 @@
 188. [The Dashboard](https://x.com/OpenAgentsInc/status/1951344146599256504)
 189. [Toward an Agentic MMORPG](https://x.com/ArcadeCityHall/status/1973580845207396815)
 190. [Goodbye Claude Code](https://x.com/OpenAgentsInc/status/1980707602804928791)
+191. [Project Tricoder](https://x.com/OpenAgentsInc/status/1981124099318415633)
