@@ -190,3 +190,4 @@
 190. [Goodbye Claude Code](https://x.com/OpenAgentsInc/status/1980707602804928791)
 191. [Project Tricoder](https://x.com/OpenAgentsInc/status/1981124099318415633)
 192. [OpenAgents Upgrades Itself](https://x.com/OpenAgentsInc/status/1981533017999814688)
+193. [Codex & Claude Code On Your Phone](https://x.com/OpenAgentsInc/status/1983960929575338281)
