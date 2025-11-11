@@ -192,3 +192,4 @@
 192. [OpenAgents Upgrades Itself](https://x.com/OpenAgentsInc/status/1981533017999814688)
 193. [Codex & Claude Code On Your Phone](https://x.com/OpenAgentsInc/status/1983960929575338281)
 194. [The Trillion-Dollar Question](https://x.com/OpenAgentsInc/status/1986655639431500034)
+195. [Designing 10x Better](https://x.com/OpenAgentsInc/status/1988293182942228779)
