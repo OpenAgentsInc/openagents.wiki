@@ -195,3 +195,4 @@
 195. [Designing 10x Better](https://x.com/OpenAgentsInc/status/1988293182942228779)
 196. [Ditch the TUI](https://x.com/OpenAgentsInc/status/1988825875127607363)
 197. [Reverse Engineering Cursor](https://x.com/OpenAgentsInc/status/1989020655602618370)
+198. [Claude Code on the Web](https://x.com/OpenAgentsInc/status/1991260906211164529)
