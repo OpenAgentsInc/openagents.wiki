@@ -198,3 +198,4 @@
 198. [Claude Code on the Web](https://x.com/OpenAgentsInc/status/1991260906211164529)
 199. [Introducing Autopilot](https://x.com/OpenAgentsInc/status/2003362087955730508)
 200. [The Agent Network](https://x.com/OpenAgentsInc/status/2006956979298685216)
+201. [Fracking Apple Silicon](https://x.com/OpenAgentsInc/status/2008326849613476335)
