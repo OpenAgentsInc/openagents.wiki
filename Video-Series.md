@@ -205,3 +205,4 @@
 205. [Vintage Microsoft Evil Shit](https://x.com/OpenAgentsInc/status/2010429987703464142)
 206. [Codex on Autopilot](https://x.com/OpenAgentsInc/status/2016039535134560301)
 207. [Your Keys, Your Coins, Your Identity](https://x.com/OpenAgentsInc/status/2016423268564001059)
+208. [Autopilot HUD](https://x.com/OpenAgentsInc/status/2016787108900335736)
