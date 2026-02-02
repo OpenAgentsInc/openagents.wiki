@@ -206,3 +206,4 @@
 206. [Codex on Autopilot](https://x.com/OpenAgentsInc/status/2016039535134560301)
 207. [Your Keys, Your Coins, Your Identity](https://x.com/OpenAgentsInc/status/2016423268564001059)
 208. [Autopilot HUD](https://x.com/OpenAgentsInc/status/2016787108900335736)
+209. [Open Moltbook](https://x.com/OpenAgentsInc/status/2018180415035408860)
