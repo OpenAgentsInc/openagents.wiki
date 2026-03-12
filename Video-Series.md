@@ -211,3 +211,4 @@
 211. [Autopilot Online](https://x.com/OpenAgentsInc/status/2021629941272477809)
 212. [Autopilot Learns Bitcoin](https://x.com/OpenAgentsInc/status/2024259092810703136)
 213. [Agent Markets](https://x.com/OpenAgentsInc/status/2030132739672887561)
+214. [Compute Market](https://x.com/OpenAgentsInc/status/2032108547333304421)
