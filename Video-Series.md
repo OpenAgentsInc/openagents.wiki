@@ -213,3 +213,4 @@
 213. [Agent Markets](https://x.com/OpenAgentsInc/status/2030132739672887561)
 214. [Compute Market](https://x.com/OpenAgentsInc/status/2032108547333304421)
 215. [Data Market](https://x.com/OpenAgentsInc/status/2035601131028500561)
+216. [Psionic](https://x.com/OpenAgentsInc/status/2036908227019809259)
