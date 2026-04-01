@@ -216,3 +216,4 @@
 216. [Psionic](https://x.com/OpenAgentsInc/status/2036908227019809259)
 217. [Psionic: Fast Qwen 3.5](https://x.com/OpenAgentsInc/status/2037717730707542232)
 218. [Probe](https://x.com/OpenAgentsInc/status/2038995499446100420)
+219. [Probe: Inference Modes](https://x.com/OpenAgentsInc/status/2039434384705753460)
