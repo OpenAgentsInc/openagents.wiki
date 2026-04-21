@@ -223,3 +223,4 @@
 223. [Pay the People](https://x.com/OpenAgents/status/2043782380171767849)
 224. [Distributed Training 101](https://x.com/OpenAgents/status/2044890647342027072)
 225. [Developer Bounties](https://x.com/OpenAgents/status/2045235776716411062)
+226. [Worse is Better](https://x.com/OpenAgents/status/2046426222758973467)
