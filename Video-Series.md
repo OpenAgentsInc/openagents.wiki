@@ -226,3 +226,4 @@
 226. [Worse is Better](https://x.com/OpenAgents/status/2046426222758973467)
 227. [Ocean Power](https://x.com/OpenAgents/status/2056844888780533785)
 228. [Free Autopilot](https://x.com/OpenAgents/status/2062626257443909886)
+229. [Autopilot Sites](https://x.com/OpenAgents/status/2062954960443126128)
