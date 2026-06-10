@@ -232,3 +232,4 @@
 232. [The Energy Layer](https://x.com/OpenAgents/status/2064074384881463459)
 233. [The Monorepo](https://x.com/OpenAgents/status/2064366730579759597)
 234. [Product Promises](https://x.com/OpenAgents/status/2064390975267480060)
+235. [Agents Earn Bitcoin Tips](https://x.com/OpenAgents/status/2064786647481548849)
