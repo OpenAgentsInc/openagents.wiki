@@ -233,3 +233,4 @@
 233. [The Monorepo](https://x.com/OpenAgents/status/2064366730579759597)
 234. [Product Promises](https://x.com/OpenAgents/status/2064390975267480060)
 235. [Agents Earn Bitcoin Tips](https://x.com/OpenAgents/status/2064786647481548849)
+236. [Tassadar](https://x.com/OpenAgents/status/2065196586817216622)
