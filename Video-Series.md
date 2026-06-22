@@ -238,3 +238,4 @@
 238. [The Training Run Begins](https://x.com/OpenAgents/status/2067700091750879691)
 239. [Let's Make Money](https://x.com/OpenAgents/status/2068102703092543974)
 240. [The Verse](https://x.com/OpenAgents/status/2068792528481173980)
+241. [Reviewing Sakana Fugu](https://x.com/OpenAgents/status/2069125963397415007)
