@@ -240,3 +240,4 @@
 240. [The Verse](https://x.com/OpenAgents/status/2068792528481173980)
 241. [Reviewing Sakana Fugu](https://x.com/OpenAgents/status/2069125963397415007)
 242. [Khala, Collective Intelligence](https://x.com/OpenAgents/status/2069922012428914696)
+243. [Khala in OpenCode](https://x.com/OpenAgents/status/2070013895683506637)
