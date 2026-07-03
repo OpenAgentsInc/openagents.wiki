@@ -243,3 +243,4 @@
 243. [Khala in OpenCode](https://x.com/OpenAgents/status/2070013895683506637)
 244. [Codex in Khala](https://x.com/OpenAgents/status/2070602618011857206)
 245. [Khala Code](https://x.com/OpenAgents/status/2072540408324722771)
+246. [Dogfooding Khala Code](https://x.com/OpenAgents/status/2072943871005282406)
