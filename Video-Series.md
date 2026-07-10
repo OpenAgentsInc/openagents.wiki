@@ -245,3 +245,4 @@
 245. [Khala Code](https://x.com/OpenAgents/status/2072540408324722771)
 246. [Dogfooding Khala Code](https://x.com/OpenAgents/status/2072943871005282406)
 247. [Sell in Public](https://x.com/OpenAgents/status/2075465650256875937)
+248. [Predictable Software](https://x.com/OpenAgents/status/2075680613731078265)
