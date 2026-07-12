@@ -247,3 +247,4 @@
 247. [Sell in Public](https://x.com/OpenAgents/status/2075465650256875937)
 248. [Predictable Software](https://x.com/OpenAgents/status/2075680613731078265)
 249. [Subagent UI Design](https://x.com/OpenAgents/status/2075869047560835291)
+250. [Ready the Fleet](https://x.com/OpenAgents/status/2076259884685779366)
