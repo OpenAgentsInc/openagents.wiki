@@ -250,3 +250,4 @@
 250. [Ready the Fleet](https://x.com/OpenAgents/status/2076259884685779366)
 251. [Desktop MVP Spec](https://x.com/OpenAgents/status/2076688325474128257)
 252. [Observer, Automated QA](https://x.com/OpenAgents/status/2076953270052852166)
+253. [Goodbye Bun](https://x.com/OpenAgents/status/2077110044626182282)
