@@ -253,3 +253,4 @@
 253. [Goodbye Bun](https://x.com/OpenAgents/status/2077110044626182282)
 254. [Bug Bash](https://x.com/OpenAgents/status/2077944272767033519)
 255. [Fast Follow](https://x.com/OpenAgents/status/2077980463180714307)
+256. [Release Candidate](https://x.com/OpenAgents/status/2078193847209742468)
