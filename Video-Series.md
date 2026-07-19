@@ -254,3 +254,4 @@
 254. [Bug Bash](https://x.com/OpenAgents/status/2077944272767033519)
 255. [Fast Follow](https://x.com/OpenAgents/status/2077980463180714307)
 256. [Release Candidate](https://x.com/OpenAgents/status/2078193847209742468)
+257. [Cursor Fails to Open a File](https://x.com/OpenAgents/status/2078687966210204011)
