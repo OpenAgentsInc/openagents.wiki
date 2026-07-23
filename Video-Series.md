@@ -257,3 +257,5 @@
 257. [Cursor Fails to Open a File](https://x.com/OpenAgents/status/2078687966210204011)
 258. [ChatGPT Codex Keeps Crashing](https://x.com/OpenAgents/status/2078921380305768953)
 259. [Verifiable Software](https://x.com/OpenAgents/status/2079311647068283131)
+260. [Sarah](https://x.com/OpenAgents/status/2080041664832311499)
+261. [Sarah Meets World](https://x.com/OpenAgents/status/2080417099566989815)
