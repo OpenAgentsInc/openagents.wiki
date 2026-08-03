@@ -262,3 +262,4 @@
 262. [Project Omega](https://x.com/OpenAgents/status/2080685653671518479)
 263. [Bitcoin Wallets Under Attack](https://x.com/OpenAgents/status/2083291233112207718)
 264. [Running Loupe](https://x.com/OpenAgents/status/2083466735944970290)
+265. [Vulnerability Scanner](https://x.com/OpenAgents/status/2084193142970949903)
