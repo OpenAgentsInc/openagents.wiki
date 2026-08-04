@@ -263,3 +263,4 @@
 263. [Bitcoin Wallets Under Attack](https://x.com/OpenAgents/status/2083291233112207718)
 264. [Running Loupe](https://x.com/OpenAgents/status/2083466735944970290)
 265. [Vulnerability Scanner](https://x.com/OpenAgents/status/2084193142970949903)
+266. [Single Points of Failure and Nostr Markets](https://x.com/OpenAgents/status/2084553883779559539)
