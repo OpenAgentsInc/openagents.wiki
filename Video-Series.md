@@ -267,3 +267,4 @@
 267. [Immortal Infrastructure](https://x.com/OpenAgents/status/2084903707162894519)
 268. [Declaration](https://x.com/OpenAgents/status/2088143973676142949)
 269. [Last Mover Advantage](https://x.com/OpenAgents/status/2088483918873825346)
+270. [Deploying Sarah](https://x.com/OpenAgents/status/2089445892193415235)
