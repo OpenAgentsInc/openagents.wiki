@@ -268,3 +268,4 @@
 268. [Declaration](https://x.com/OpenAgents/status/2088143973676142949)
 269. [Last Mover Advantage](https://x.com/OpenAgents/status/2088483918873825346)
 270. [Deploying Sarah](https://x.com/OpenAgents/status/2089445892193415235)
+271. [Sarah on the BEAM](https://x.com/OpenAgents/status/2089967302510878802)
