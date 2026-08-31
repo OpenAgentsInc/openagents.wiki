@@ -273,3 +273,4 @@
 273. [Open Source](https://x.com/OpenAgents/status/2090295429640396967)
 274. [The First Repo](https://x.com/OpenAgentsInc/status/2090892774669275186)
 275. [Coder](https://x.com/OpenAgentsInc/status/2092836555756823023)
+276. [Coder Cloud](https://x.com/OpenAgentsInc/status/2094539323374698817)
