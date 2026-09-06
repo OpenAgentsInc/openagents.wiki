@@ -276,3 +276,4 @@
 276. [Coder Cloud](https://x.com/OpenAgentsInc/status/2094539323374698817)
 277. [Coder Terminal](https://x.com/OpenAgentsInc/status/2095596118080151936)
 278. [Coder Commands Codex & Claude](https://x.com/OpenAgentsInc/status/2096058017133261230)
+279. [Raiding Claude Code](https://x.com/OpenAgentsInc/status/2096453282734526797)
