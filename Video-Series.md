@@ -278,3 +278,4 @@
 278. [Coder Commands Codex & Claude](https://x.com/OpenAgentsInc/status/2096058017133261230)
 279. [Raiding Claude Code](https://x.com/OpenAgentsInc/status/2096453282734526797)
 280. [CoderOS](https://x.com/OpenAgentsInc/status/2097173500079346163)
+281. [Coder Mobile](https://x.com/OpenAgentsInc/status/2097558311184842942)
