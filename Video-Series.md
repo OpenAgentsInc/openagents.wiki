@@ -279,3 +279,4 @@
 279. [Raiding Claude Code](https://x.com/OpenAgentsInc/status/2096453282734526797)
 280. [CoderOS](https://x.com/OpenAgentsInc/status/2097173500079346163)
 281. [Coder Mobile](https://x.com/OpenAgentsInc/status/2097558311184842942)
+282. [Not Asking Permission](https://x.com/OpenAgentsInc/status/2099542186710671752)
