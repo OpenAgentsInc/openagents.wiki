@@ -281,3 +281,4 @@
 281. [Coder Mobile](https://x.com/OpenAgentsInc/status/2097558311184842942)
 282. [Not Asking Permission](https://x.com/OpenAgentsInc/status/2099542186710671752)
 283. [Coder for Gamers?](https://x.com/OpenAgentsInc/status/2099887688950161642)
+284. [Gamifying Coder](https://x.com/OpenAgentsInc/status/2099943679444357241)
