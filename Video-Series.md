@@ -280,3 +280,4 @@
 280. [CoderOS](https://x.com/OpenAgentsInc/status/2097173500079346163)
 281. [Coder Mobile](https://x.com/OpenAgentsInc/status/2097558311184842942)
 282. [Not Asking Permission](https://x.com/OpenAgentsInc/status/2099542186710671752)
+283. [Coder for Gamers?](https://x.com/OpenAgentsInc/status/2099887688950161642)
