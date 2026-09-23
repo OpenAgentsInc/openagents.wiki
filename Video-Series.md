@@ -284,3 +284,4 @@
 284. [Gamifying Coder](https://x.com/OpenAgentsInc/status/2099943679444357241)
 285. [Bendcoder](https://x.com/OpenAgentsInc/status/2101190444344328280)
 286. [System One in Coding Agents](https://x.com/OpenAgentsInc/status/2102110125083492458)
+287. [Building a System One Coding Agent](https://x.com/OpenAgentsInc/status/2102773483109335209)
