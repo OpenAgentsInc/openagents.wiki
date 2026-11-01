@@ -287,3 +287,4 @@
 287. [Building a System One Coding Agent](https://x.com/OpenAgentsInc/status/2102773483109335209)
 288. [Three DevDays Later](https://x.com/OpenAgentsInc/status/2105372666995868125)
 289. [OpenAgents](https://x.com/OpenAgentsInc/status/2105903502060859718)
+290. [Enter the Verse](https://x.com/OpenAgentsInc/status/2116731414846529819)
