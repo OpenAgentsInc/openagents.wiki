@@ -291,3 +291,4 @@
 291. [Accelerate](https://x.com/OpenAgentsInc/status/2118182733071401368)
 292. [The Penultimate Frontier](https://x.com/OpenAgentsInc/status/2118517360172958125)
 293. [Everglade](https://x.com/OpenAgentsInc/status/2120007889158893594)
+294. [Bitcoin From Scratch](https://x.com/OpenAgentsInc/status/2120568459431907429)
