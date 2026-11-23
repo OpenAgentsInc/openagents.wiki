@@ -295,3 +295,4 @@
 295. [Nostr From Scratch](https://x.com/OpenAgentsInc/status/2121090238680310015)
 296. [Coup](https://x.com/OpenAgentsInc/status/2121850746270367903)
 297. [Goodbye Claude Code](https://x.com/OpenAgentsInc/status/2123911443619643533)
+298. [Acceleration Week](https://x.com/OpenAgentsInc/status/2124947387911172334)
