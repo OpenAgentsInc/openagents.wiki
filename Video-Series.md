@@ -297,3 +297,4 @@
 297. [Goodbye Claude Code](https://x.com/OpenAgentsInc/status/2123911443619643533)
 298. [Acceleration Week](https://x.com/OpenAgentsInc/status/2124947387911172334)
 299. [Porting Claude Code](https://x.com/OpenAgentsInc/status/2125269814000456165)
+300. [Open Beta](https://x.com/OpenAgentsInc/status/2127498605950840937)
