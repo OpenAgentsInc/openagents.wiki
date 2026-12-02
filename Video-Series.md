@@ -299,3 +299,4 @@
 299. [Porting Claude Code](https://x.com/OpenAgentsInc/status/2125269814000456165)
 300. [Open Beta](https://x.com/OpenAgentsInc/status/2127498605950840937)
 301. [Uncensored Local Models](https://x.com/OpenAgentsInc/status/2127842384948215955)
+302. [Running Ergo](https://x.com/OpenAgentsInc/status/2127985455320707379)
