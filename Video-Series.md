@@ -301,3 +301,4 @@
 301. [Uncensored Local Models](https://x.com/OpenAgentsInc/status/2127842384948215955)
 302. [Running Ergo](https://x.com/OpenAgentsInc/status/2127985455320707379)
 303. [Cloudflare FUD](https://x.com/OpenAgentsInc/status/2128519089890943240)
+304. [Local Qwen 4](https://x.com/OpenAgentsInc/status/2129067829731225938)
