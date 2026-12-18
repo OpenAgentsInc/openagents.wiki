@@ -305,3 +305,4 @@
 305. [Model Torrents](https://x.com/OpenAgentsInc/status/2130553611176288448)
 306. [Psionic Qwen 4 Abliterated](https://x.com/OpenAgentsInc/status/2132566332625629543)
 307. [Psionic Code](https://x.com/OpenAgentsInc/status/2133804275113316458)
+308. [Psionic Code, Mistral Edition](https://x.com/OpenAgentsInc/status/2133965472248848547)
