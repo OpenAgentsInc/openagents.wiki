@@ -306,3 +306,4 @@
 306. [Psionic Qwen 4 Abliterated](https://x.com/OpenAgentsInc/status/2132566332625629543)
 307. [Psionic Code](https://x.com/OpenAgentsInc/status/2133804275113316458)
 308. [Psionic Code, Mistral Edition](https://x.com/OpenAgentsInc/status/2133965472248848547)
+309. [Psionic Code, Free Helium Edition](https://x.com/OpenAgentsInc/status/2134052457407758349)
